@@ -1,500 +1,500 @@
-67679:10-26 15:40:13.216  9324  9324 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-67726:10-26 15:40:14.236  9324  9324 D AndroidRuntime: Shutting down VM
-67805:10-26 15:40:15.293  9345  9345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-67806:10-26 15:40:15.297  9345  9345 I AndroidRuntime: Using default boot image
-67807:10-26 15:40:15.297  9345  9345 I AndroidRuntime: Leaving lock profiling enabled
-67820:10-26 15:40:15.377  9345  9345 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-67865:10-26 15:40:16.393  9345  9345 D AndroidRuntime: Shutting down VM
-67945:10-26 15:40:17.274   478   893 D MediaPlayerService: OMX service is not available
-68019:10-26 15:40:18.187  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-68020:10-26 15:40:18.188  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-68024:10-26 15:40:18.190  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-68038:10-26 15:40:20.483  9380  9380 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-68039:10-26 15:40:20.487  9380  9380 I AndroidRuntime: Using default boot image
-68040:10-26 15:40:20.487  9380  9380 I AndroidRuntime: Leaving lock profiling enabled
-68053:10-26 15:40:20.569  9380  9380 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-68108:10-26 15:40:21.592  9380  9380 D AndroidRuntime: Shutting down VM
-68185:10-26 15:40:24.545  9401  9401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-68186:10-26 15:40:24.549  9401  9401 I AndroidRuntime: Using default boot image
-68187:10-26 15:40:24.549  9401  9401 I AndroidRuntime: Leaving lock profiling enabled
-68200:10-26 15:40:24.631  9401  9401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-68247:10-26 15:40:25.650  9401  9401 D AndroidRuntime: Shutting down VM
-68326:10-26 15:40:26.702  9421  9421 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-68327:10-26 15:40:26.706  9421  9421 I AndroidRuntime: Using default boot image
-68328:10-26 15:40:26.706  9421  9421 I AndroidRuntime: Leaving lock profiling enabled
-68341:10-26 15:40:26.786  9421  9421 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-68390:10-26 15:40:27.802  9421  9421 D AndroidRuntime: Shutting down VM
-68475:10-26 15:40:35.315  9452  9452 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-68476:10-26 15:40:35.318  9452  9452 I AndroidRuntime: Using default boot image
-68477:10-26 15:40:35.319  9452  9452 I AndroidRuntime: Leaving lock profiling enabled
-68490:10-26 15:40:35.396  9452  9452 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-68547:10-26 15:40:36.428  9452  9452 D AndroidRuntime: Shutting down VM
-68618:10-26 15:40:37.330   523  2632 D CoreBackPreview: Window{22322ba u0 net.kravos.jezik/net.kravos.jezik.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@550b086, mPriority=0, mIsAnimationCallback=false}
-68619:10-26 15:40:37.360   523  1182 I ImeTracker: net.kravos.jezik:ffa7e970: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-68620:10-26 15:40:37.360   523  1182 I ImeTracker: net.kravos.jezik:ffa7e970: onCancelled at PHASE_SERVER_SHOULD_HIDE
-68623:10-26 15:40:37.363  1553  1553 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.jezik fieldId=0 fieldName=null extras=null}, false)
-68633:10-26 15:40:41.503  9481  9481 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-68634:10-26 15:40:41.506  9481  9481 I AndroidRuntime: Using default boot image
-68635:10-26 15:40:41.506  9481  9481 I AndroidRuntime: Leaving lock profiling enabled
-68648:10-26 15:40:41.586  9481  9481 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-68697:10-26 15:40:42.605  9481  9481 D AndroidRuntime: Shutting down VM
-68773:10-26 15:40:43.492   523   894 D CoreBackPreview: Window{22322ba u0 net.kravos.jezik/net.kravos.jezik.ui.MainActivity}: Setting back callback null
-68774:10-26 15:40:43.494   523   894 W InputManager-JNI: Input channel object '22322ba net.kravos.jezik/net.kravos.jezik.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-68780:10-26 15:40:43.511   478  3052 D MediaPlayerService: OMX service is not available
-68839:10-26 15:40:43.526   523   894 I ImeTracker: net.kravos.jezik:a6b51d94: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-68840:10-26 15:40:43.526   523   894 I ImeTracker: net.kravos.jezik:a6b51d94: onCancelled at PHASE_SERVER_SHOULD_HIDE
-68844:10-26 15:40:43.528  1553  1553 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.jezik fieldId=0 fieldName=null extras=null}, false)
-68855:10-26 15:40:44.932  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-68856:10-26 15:40:44.932  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-68863:10-26 15:40:44.934  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-68873:10-26 15:40:48.561  9513  9513 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-68874:10-26 15:40:48.565  9513  9513 I AndroidRuntime: Using default boot image
-68875:10-26 15:40:48.565  9513  9513 I AndroidRuntime: Leaving lock profiling enabled
-68890:10-26 15:40:48.652  9513  9513 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-68938:10-26 15:40:49.667  9513  9513 D AndroidRuntime: Shutting down VM
-69022:10-26 15:40:50.719  9534  9534 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-69023:10-26 15:40:50.723  9534  9534 I AndroidRuntime: Using default boot image
-69024:10-26 15:40:50.723  9534  9534 I AndroidRuntime: Leaving lock profiling enabled
-69038:10-26 15:40:50.803  9534  9534 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-69087:10-26 15:40:51.819  9534  9534 D AndroidRuntime: Shutting down VM
-69162:10-26 15:40:52.716   478  4627 D MediaPlayerService: OMX service is not available
-69227:10-26 15:40:54.774  9564  9564 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-69228:10-26 15:40:54.778  9564  9564 I AndroidRuntime: Using default boot image
-69229:10-26 15:40:54.778  9564  9564 I AndroidRuntime: Leaving lock profiling enabled
-69242:10-26 15:40:54.862  9564  9564 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-69285:10-26 15:40:55.059  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-69286:10-26 15:40:55.059  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-69293:10-26 15:40:55.063  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-69314:10-26 15:40:55.888  9564  9564 D AndroidRuntime: Shutting down VM
-69379:10-26 15:40:56.819  9582  9582 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-69380:10-26 15:40:56.823  9582  9582 I AndroidRuntime: Using default boot image
-69381:10-26 15:40:56.823  9582  9582 I AndroidRuntime: Leaving lock profiling enabled
-69394:10-26 15:40:56.906  9582  9582 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-69450:10-26 15:40:57.927  9582  9582 D AndroidRuntime: Shutting down VM
-69521:10-26 15:40:58.814   478  4627 D MediaPlayerService: OMX service is not available
-69595:10-26 15:41:00.378  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-69596:10-26 15:41:00.378  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-69604:10-26 15:41:00.381  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-69613:10-26 15:41:00.878  9613  9613 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-69614:10-26 15:41:00.882  9613  9613 I AndroidRuntime: Using default boot image
-69615:10-26 15:41:00.882  9613  9613 I AndroidRuntime: Leaving lock profiling enabled
-69628:10-26 15:41:00.964  9613  9613 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-69677:10-26 15:41:01.979  9613  9613 D AndroidRuntime: Shutting down VM
-69750:10-26 15:41:02.916  9629  9629 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-69751:10-26 15:41:02.920  9629  9629 I AndroidRuntime: Using default boot image
-69752:10-26 15:41:02.920  9629  9629 I AndroidRuntime: Leaving lock profiling enabled
-69765:10-26 15:41:03.002  9629  9629 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-69816:10-26 15:41:04.025  9629  9629 D AndroidRuntime: Shutting down VM
-69890:10-26 15:41:04.916   478  3053 D MediaPlayerService: OMX service is not available
-69960:10-26 15:41:05.828  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-69961:10-26 15:41:05.828  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-69969:10-26 15:41:05.833  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-69974:10-26 15:41:06.977  9661  9661 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-69975:10-26 15:41:06.981  9661  9661 I AndroidRuntime: Using default boot image
-69976:10-26 15:41:06.981  9661  9661 I AndroidRuntime: Leaving lock profiling enabled
-69989:10-26 15:41:07.062  9661  9661 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-70035:10-26 15:41:08.088  9661  9661 D AndroidRuntime: Shutting down VM
-70111:10-26 15:41:09.021  9677  9677 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-70112:10-26 15:41:09.025  9677  9677 I AndroidRuntime: Using default boot image
-70113:10-26 15:41:09.025  9677  9677 I AndroidRuntime: Leaving lock profiling enabled
-70128:10-26 15:41:09.113  9677  9677 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-70171:10-26 15:41:10.135  9677  9677 D AndroidRuntime: Shutting down VM
-70255:10-26 15:41:11.032   478  4627 D MediaPlayerService: OMX service is not available
-70324:10-26 15:41:12.181  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-70325:10-26 15:41:12.181  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-70331:10-26 15:41:12.183  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-70338:10-26 15:41:13.085  9708  9708 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-70339:10-26 15:41:13.089  9708  9708 I AndroidRuntime: Using default boot image
-70340:10-26 15:41:13.089  9708  9708 I AndroidRuntime: Leaving lock profiling enabled
-70353:10-26 15:41:13.171  9708  9708 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-70398:10-26 15:41:14.202  9708  9708 D AndroidRuntime: Shutting down VM
-70482:10-26 15:41:15.260  9729  9729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-70483:10-26 15:41:15.263  9729  9729 I AndroidRuntime: Using default boot image
-70484:10-26 15:41:15.263  9729  9729 I AndroidRuntime: Leaving lock profiling enabled
-70497:10-26 15:41:15.346  9729  9729 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-70543:10-26 15:41:16.367  9729  9729 D AndroidRuntime: Shutting down VM
-70628:10-26 15:41:17.266   478  3053 D MediaPlayerService: OMX service is not available
-70695:10-26 15:41:18.975  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-70696:10-26 15:41:18.975  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-70704:10-26 15:41:18.979  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-70709:10-26 15:41:19.319  9760  9760 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-70710:10-26 15:41:19.323  9760  9760 I AndroidRuntime: Using default boot image
-70711:10-26 15:41:19.323  9760  9760 I AndroidRuntime: Leaving lock profiling enabled
-70724:10-26 15:41:19.404  9760  9760 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-70770:10-26 15:41:20.426  9760  9760 D AndroidRuntime: Shutting down VM
-70845:10-26 15:41:21.355  9776  9776 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-70846:10-26 15:41:21.359  9776  9776 I AndroidRuntime: Using default boot image
-70847:10-26 15:41:21.359  9776  9776 I AndroidRuntime: Leaving lock profiling enabled
-70860:10-26 15:41:21.441  9776  9776 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-70913:10-26 15:41:22.473  9776  9776 D AndroidRuntime: Shutting down VM
-70993:10-26 15:41:25.430  9798  9798 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-70994:10-26 15:41:25.434  9798  9798 I AndroidRuntime: Using default boot image
-70995:10-26 15:41:25.434  9798  9798 I AndroidRuntime: Leaving lock profiling enabled
-71008:10-26 15:41:25.513  9798  9798 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-71054:10-26 15:41:26.529  9798  9798 D AndroidRuntime: Shutting down VM
-71130:10-26 15:41:27.459  9815  9815 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-71131:10-26 15:41:27.463  9815  9815 I AndroidRuntime: Using default boot image
-71132:10-26 15:41:27.463  9815  9815 I AndroidRuntime: Leaving lock profiling enabled
-71145:10-26 15:41:27.550  9815  9815 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-71204:10-26 15:41:28.572  9815  9815 D AndroidRuntime: Shutting down VM
-71271:10-26 15:41:29.483   478   893 D MediaPlayerService: OMX service is not available
-71339:10-26 15:41:31.399  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-71340:10-26 15:41:31.399  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-71347:10-26 15:41:31.403  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-71353:10-26 15:41:31.534  9847  9847 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-71354:10-26 15:41:31.538  9847  9847 I AndroidRuntime: Using default boot image
-71355:10-26 15:41:31.538  9847  9847 I AndroidRuntime: Leaving lock profiling enabled
-71368:10-26 15:41:31.626  9847  9847 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-71414:10-26 15:41:32.652  9847  9847 D AndroidRuntime: Shutting down VM
-71490:10-26 15:41:33.575  9863  9863 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-71491:10-26 15:41:33.579  9863  9863 I AndroidRuntime: Using default boot image
-71492:10-26 15:41:33.579  9863  9863 I AndroidRuntime: Leaving lock profiling enabled
-71505:10-26 15:41:33.661  9863  9863 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-71564:10-26 15:41:34.681  9863  9863 D AndroidRuntime: Shutting down VM
-71634:10-26 15:41:35.565   478   893 D MediaPlayerService: OMX service is not available
-71701:10-26 15:41:37.088  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-71702:10-26 15:41:37.088  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-71709:10-26 15:41:37.093  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-71715:10-26 15:41:37.631  9895  9895 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-71716:10-26 15:41:37.635  9895  9895 I AndroidRuntime: Using default boot image
-71717:10-26 15:41:37.635  9895  9895 I AndroidRuntime: Leaving lock profiling enabled
-71730:10-26 15:41:37.715  9895  9895 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-71784:10-26 15:41:38.734  9895  9895 D AndroidRuntime: Shutting down VM
-71857:10-26 15:41:39.770  9916  9916 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-71858:10-26 15:41:39.774  9916  9916 I AndroidRuntime: Using default boot image
-71859:10-26 15:41:39.774  9916  9916 I AndroidRuntime: Leaving lock profiling enabled
-71872:10-26 15:41:39.854  9916  9916 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-71926:10-26 15:41:40.873  9916  9916 D AndroidRuntime: Shutting down VM
-71997:10-26 15:41:41.763   478   893 D MediaPlayerService: OMX service is not available
-72069:10-26 15:41:43.311  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-72070:10-26 15:41:43.311  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-72078:10-26 15:41:43.315  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-72083:10-26 15:41:43.817  9948  9948 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-72084:10-26 15:41:43.821  9948  9948 I AndroidRuntime: Using default boot image
-72085:10-26 15:41:43.821  9948  9948 I AndroidRuntime: Leaving lock profiling enabled
-72098:10-26 15:41:43.900  9948  9948 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-72152:10-26 15:41:44.920  9948  9948 D AndroidRuntime: Shutting down VM
-72220:10-26 15:41:45.855  9964  9964 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-72221:10-26 15:41:45.859  9964  9964 I AndroidRuntime: Using default boot image
-72222:10-26 15:41:45.859  9964  9964 I AndroidRuntime: Leaving lock profiling enabled
-72235:10-26 15:41:45.938  9964  9964 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-72293:10-26 15:41:46.957  9964  9964 D AndroidRuntime: Shutting down VM
-72365:10-26 15:41:49.904  9985  9985 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-72366:10-26 15:41:49.908  9985  9985 I AndroidRuntime: Using default boot image
-72367:10-26 15:41:49.908  9985  9985 I AndroidRuntime: Leaving lock profiling enabled
-72380:10-26 15:41:49.989  9985  9985 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-72430:10-26 15:41:51.018  9985  9985 D AndroidRuntime: Shutting down VM
-72501:10-26 15:41:51.945 10001 10001 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-72502:10-26 15:41:51.949 10001 10001 I AndroidRuntime: Using default boot image
-72503:10-26 15:41:51.949 10001 10001 I AndroidRuntime: Leaving lock profiling enabled
-72516:10-26 15:41:52.027 10001 10001 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-72572:10-26 15:41:53.045 10001 10001 D AndroidRuntime: Shutting down VM
-72642:10-26 15:41:53.931   478  3053 D MediaPlayerService: OMX service is not available
-72715:10-26 15:41:55.151  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-72716:10-26 15:41:55.151  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-72724:10-26 15:41:55.155  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-72731:10-26 15:41:56.000 10033 10033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-72732:10-26 15:41:56.003 10033 10033 I AndroidRuntime: Using default boot image
-72733:10-26 15:41:56.003 10033 10033 I AndroidRuntime: Leaving lock profiling enabled
-72746:10-26 15:41:56.082 10033 10033 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-72803:10-26 15:41:57.100 10033 10033 D AndroidRuntime: Shutting down VM
-72922:10-26 15:41:57.193  1026  1026 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
-72923:10-26 15:41:57.193  1026  1026 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
-72924:10-26 15:41:57.195  1026  1026 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
-72926:10-26 15:41:57.197  1026  1026 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
-72963:10-26 15:41:57.247  1026  1026 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
-72964:10-26 15:41:57.247  1026  1026 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
-72965:10-26 15:41:57.247  1026  1026 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
-72966:10-26 15:41:57.247  1026  1026 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
-73036:10-26 15:41:58.014 10052 10052 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-73037:10-26 15:41:58.017 10052 10052 I AndroidRuntime: Using default boot image
-73038:10-26 15:41:58.017 10052 10052 I AndroidRuntime: Leaving lock profiling enabled
-73053:10-26 15:41:58.091 10052 10052 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-73111:10-26 15:41:59.108 10052 10052 D AndroidRuntime: Shutting down VM
-73180:10-26 15:41:59.997   478  3053 D MediaPlayerService: OMX service is not available
-73255:10-26 15:42:02.039 10084 10084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-73256:10-26 15:42:02.042 10084 10084 I AndroidRuntime: Using default boot image
-73257:10-26 15:42:02.042 10084 10084 I AndroidRuntime: Leaving lock profiling enabled
-73271:10-26 15:42:02.117 10084 10084 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-73313:10-26 15:42:02.596  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-73314:10-26 15:42:02.596  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-73341:10-26 15:42:03.138 10084 10084 D AndroidRuntime: Shutting down VM
-73411:10-26 15:42:04.166 10105 10105 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-73412:10-26 15:42:04.170 10105 10105 I AndroidRuntime: Using default boot image
-73413:10-26 15:42:04.170 10105 10105 I AndroidRuntime: Leaving lock profiling enabled
-73426:10-26 15:42:04.246 10105 10105 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-73473:10-26 15:42:05.269 10105 10105 D AndroidRuntime: Shutting down VM
-73560:10-26 15:42:08.197 10126 10126 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-73561:10-26 15:42:08.200 10126 10126 I AndroidRuntime: Using default boot image
-73562:10-26 15:42:08.200 10126 10126 I AndroidRuntime: Leaving lock profiling enabled
-73575:10-26 15:42:08.272 10126 10126 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-73620:10-26 15:42:09.291 10126 10126 D AndroidRuntime: Shutting down VM
-73700:10-26 15:42:10.307 10146 10146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-73701:10-26 15:42:10.310 10146 10146 I AndroidRuntime: Using default boot image
-73702:10-26 15:42:10.310 10146 10146 I AndroidRuntime: Leaving lock profiling enabled
-73715:10-26 15:42:10.386 10146 10146 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-73761:10-26 15:42:11.400 10146 10146 D AndroidRuntime: Shutting down VM
-73844:10-26 15:42:16.454 10172 10172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-73845:10-26 15:42:16.457 10172 10172 I AndroidRuntime: Using default boot image
-73846:10-26 15:42:16.457 10172 10172 I AndroidRuntime: Leaving lock profiling enabled
-73859:10-26 15:42:16.531 10172 10172 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-73910:10-26 15:42:17.545 10172 10172 D AndroidRuntime: Shutting down VM
-74169:10-26 15:42:23.138 10234 10234 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-74170:10-26 15:42:23.141 10234 10234 I AndroidRuntime: Using default boot image
-74171:10-26 15:42:23.141 10234 10234 I AndroidRuntime: Leaving lock profiling enabled
-74184:10-26 15:42:23.215 10234 10234 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-74243:10-26 15:42:24.241 10234 10234 D AndroidRuntime: Shutting down VM
-74337:10-26 15:42:33.848 10278 10278 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-74338:10-26 15:42:33.851 10278 10278 I AndroidRuntime: Using default boot image
-74339:10-26 15:42:33.851 10278 10278 I AndroidRuntime: Leaving lock profiling enabled
-74352:10-26 15:42:33.922 10278 10278 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-74453:10-26 15:42:34.951 10278 10278 D AndroidRuntime: Shutting down VM
-74675:10-26 15:42:36.978   523   541 V WindowManager:     info={id=7 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5d43184 Task{be46fdf #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7fc670f sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{a10179f Task{1d8dc4f #8 type=standard A=10192:net.kravos.jezik}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4b0f420 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{a645249 token=android.os.Binder@2562050})/@0xb30ce77 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-74723:10-26 15:42:40.003 10349 10349 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-74724:10-26 15:42:40.006 10349 10349 I AndroidRuntime: Using default boot image
-74725:10-26 15:42:40.006 10349 10349 I AndroidRuntime: Leaving lock profiling enabled
-74738:10-26 15:42:40.082 10349 10349 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-74796:10-26 15:42:41.113 10349 10349 D AndroidRuntime: Shutting down VM
-74864:10-26 15:42:42.032   478  3053 D MediaPlayerService: OMX service is not available
-74935:10-26 15:42:42.552  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-74936:10-26 15:42:42.552  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-74952:10-26 15:42:47.043 10381 10381 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-74957:10-26 15:42:47.046 10381 10381 I AndroidRuntime: Using default boot image
-74958:10-26 15:42:47.046 10381 10381 I AndroidRuntime: Leaving lock profiling enabled
-74971:10-26 15:42:47.117 10381 10381 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-75021:10-26 15:42:48.137 10381 10381 D AndroidRuntime: Shutting down VM
-75099:10-26 15:42:49.151 10401 10401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-75100:10-26 15:42:49.154 10401 10401 I AndroidRuntime: Using default boot image
-75101:10-26 15:42:49.154 10401 10401 I AndroidRuntime: Leaving lock profiling enabled
-75114:10-26 15:42:49.226 10401 10401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-75159:10-26 15:42:50.244 10401 10401 D AndroidRuntime: Shutting down VM
-75238:10-26 15:42:51.116   478  4486 D MediaPlayerService: OMX service is not available
-75305:10-26 15:42:51.643  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-75306:10-26 15:42:51.643  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-75324:10-26 15:42:54.288 10437 10437 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-75325:10-26 15:42:54.291 10437 10437 I AndroidRuntime: Using default boot image
-75326:10-26 15:42:54.291 10437 10437 I AndroidRuntime: Leaving lock profiling enabled
-75339:10-26 15:42:54.363 10437 10437 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-75387:10-26 15:42:55.381 10437 10437 D AndroidRuntime: Shutting down VM
-75469:10-26 15:42:56.280   478  3023 D MediaPlayerService: OMX service is not available
-75533:10-26 15:42:56.898  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-75534:10-26 15:42:56.898  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-75541:10-26 15:42:56.902  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-75551:10-26 15:42:58.316 10468 10468 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-75552:10-26 15:42:58.319 10468 10468 I AndroidRuntime: Using default boot image
-75553:10-26 15:42:58.319 10468 10468 I AndroidRuntime: Leaving lock profiling enabled
-75566:10-26 15:42:58.392 10468 10468 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-75614:10-26 15:42:59.408 10468 10468 D AndroidRuntime: Shutting down VM
-75703:10-26 15:43:00.415 10488 10488 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-75704:10-26 15:43:00.418 10488 10488 I AndroidRuntime: Using default boot image
-75705:10-26 15:43:00.418 10488 10488 I AndroidRuntime: Leaving lock profiling enabled
-75718:10-26 15:43:00.490 10488 10488 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-75768:10-26 15:43:01.508 10488 10488 D AndroidRuntime: Shutting down VM
-75846:10-26 15:43:02.380   478  4486 D MediaPlayerService: OMX service is not available
-75916:10-26 15:43:02.999  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-75917:10-26 15:43:02.999  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-75924:10-26 15:43:03.002  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-75944:10-26 15:43:05.550 10525 10525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-75945:10-26 15:43:05.553 10525 10525 I AndroidRuntime: Using default boot image
-75946:10-26 15:43:05.553 10525 10525 I AndroidRuntime: Leaving lock profiling enabled
-75959:10-26 15:43:05.624 10525 10525 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-76052:10-26 15:43:06.646 10525 10525 D AndroidRuntime: Shutting down VM
-76134:10-26 15:43:09.578 10589 10589 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-76135:10-26 15:43:09.581 10589 10589 I AndroidRuntime: Using default boot image
-76136:10-26 15:43:09.581 10589 10589 I AndroidRuntime: Leaving lock profiling enabled
-76149:10-26 15:43:09.654 10589 10589 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-76204:10-26 15:43:10.679 10589 10589 D AndroidRuntime: Shutting down VM
-76282:10-26 15:43:11.688 10610 10610 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-76283:10-26 15:43:11.691 10610 10610 I AndroidRuntime: Using default boot image
-76284:10-26 15:43:11.691 10610 10610 I AndroidRuntime: Leaving lock profiling enabled
-76297:10-26 15:43:11.763 10610 10610 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-76351:10-26 15:43:12.775 10610 10610 D AndroidRuntime: Shutting down VM
-76421:10-26 15:43:13.653   478  4486 D MediaPlayerService: OMX service is not available
-76489:10-26 15:43:14.099  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-76490:10-26 15:43:14.100  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-76508:10-26 15:43:16.826 10646 10646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-76509:10-26 15:43:16.829 10646 10646 I AndroidRuntime: Using default boot image
-76510:10-26 15:43:16.829 10646 10646 I AndroidRuntime: Leaving lock profiling enabled
-76523:10-26 15:43:16.902 10646 10646 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-76569:10-26 15:43:17.918 10646 10646 D AndroidRuntime: Shutting down VM
-76652:10-26 15:43:20.848 10667 10667 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-76653:10-26 15:43:20.851 10667 10667 I AndroidRuntime: Using default boot image
-76654:10-26 15:43:20.851 10667 10667 I AndroidRuntime: Leaving lock profiling enabled
-76667:10-26 15:43:20.927 10667 10667 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-76722:10-26 15:43:21.944 10667 10667 D AndroidRuntime: Shutting down VM
-76792:10-26 15:43:22.955 10688 10688 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-76793:10-26 15:43:22.958 10688 10688 I AndroidRuntime: Using default boot image
-76794:10-26 15:43:22.958 10688 10688 I AndroidRuntime: Leaving lock profiling enabled
-76807:10-26 15:43:23.031 10688 10688 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-76853:10-26 15:43:24.048 10688 10688 D AndroidRuntime: Shutting down VM
-76931:10-26 15:43:24.923   478  3053 D MediaPlayerService: OMX service is not available
-77004:10-26 15:43:25.627  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-77005:10-26 15:43:25.627  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-77012:10-26 15:43:25.631  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-77024:10-26 15:43:28.095 10723 10723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-77025:10-26 15:43:28.098 10723 10723 I AndroidRuntime: Using default boot image
-77026:10-26 15:43:28.098 10723 10723 I AndroidRuntime: Leaving lock profiling enabled
-77039:10-26 15:43:28.174 10723 10723 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-77098:10-26 15:43:29.207 10723 10723 D AndroidRuntime: Shutting down VM
-77168:10-26 15:43:32.143 10745 10745 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-77169:10-26 15:43:32.146 10745 10745 I AndroidRuntime: Using default boot image
-77170:10-26 15:43:32.146 10745 10745 I AndroidRuntime: Leaving lock profiling enabled
-77183:10-26 15:43:32.216 10745 10745 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-77237:10-26 15:43:33.242 10745 10745 D AndroidRuntime: Shutting down VM
-77310:10-26 15:43:34.259 10765 10765 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-77311:10-26 15:43:34.262 10765 10765 I AndroidRuntime: Using default boot image
-77312:10-26 15:43:34.262 10765 10765 I AndroidRuntime: Leaving lock profiling enabled
-77325:10-26 15:43:34.334 10765 10765 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-77373:10-26 15:43:35.353 10765 10765 D AndroidRuntime: Shutting down VM
-77451:10-26 15:43:36.231   478  3023 D MediaPlayerService: OMX service is not available
-77522:10-26 15:43:37.256  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-77523:10-26 15:43:37.256  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-77540:10-26 15:43:39.402 10801 10801 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-77541:10-26 15:43:39.405 10801 10801 I AndroidRuntime: Using default boot image
-77542:10-26 15:43:39.405 10801 10801 I AndroidRuntime: Leaving lock profiling enabled
-77555:10-26 15:43:39.478 10801 10801 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-77602:10-26 15:43:40.494 10801 10801 D AndroidRuntime: Shutting down VM
-77685:10-26 15:43:43.427 10823 10823 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-77686:10-26 15:43:43.430 10823 10823 I AndroidRuntime: Using default boot image
-77687:10-26 15:43:43.430 10823 10823 I AndroidRuntime: Leaving lock profiling enabled
-77700:10-26 15:43:43.501 10823 10823 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-77746:10-26 15:43:44.520 10823 10823 D AndroidRuntime: Shutting down VM
-77828:10-26 15:43:45.533 10843 10843 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-77829:10-26 15:43:45.536 10843 10843 I AndroidRuntime: Using default boot image
-77830:10-26 15:43:45.536 10843 10843 I AndroidRuntime: Leaving lock profiling enabled
-77843:10-26 15:43:45.606 10843 10843 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-77924:10-26 15:43:46.633 10843 10843 D AndroidRuntime: Shutting down VM
-77967:10-26 15:43:47.504   478  3023 D MediaPlayerService: OMX service is not available
-78033:10-26 15:43:48.409  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-78034:10-26 15:43:48.409  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-78051:10-26 15:43:50.677 10878 10878 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-78052:10-26 15:43:50.681 10878 10878 I AndroidRuntime: Using default boot image
-78053:10-26 15:43:50.681 10878 10878 I AndroidRuntime: Leaving lock profiling enabled
-78066:10-26 15:43:50.756 10878 10878 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-78113:10-26 15:43:51.774 10878 10878 D AndroidRuntime: Shutting down VM
-78195:10-26 15:43:54.704 10899 10899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-78196:10-26 15:43:54.707 10899 10899 I AndroidRuntime: Using default boot image
-78197:10-26 15:43:54.707 10899 10899 I AndroidRuntime: Leaving lock profiling enabled
-78210:10-26 15:43:54.777 10899 10899 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-78270:10-26 15:43:55.801 10899 10899 D AndroidRuntime: Shutting down VM
-78337:10-26 15:43:56.821 10919 10919 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-78338:10-26 15:43:56.824 10919 10919 I AndroidRuntime: Using default boot image
-78339:10-26 15:43:56.824 10919 10919 I AndroidRuntime: Leaving lock profiling enabled
-78352:10-26 15:43:56.896 10919 10919 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-78402:10-26 15:43:57.917 10919 10919 D AndroidRuntime: Shutting down VM
-78476:10-26 15:43:58.795   478  4627 D MediaPlayerService: OMX service is not available
-78551:10-26 15:44:00.412  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-78552:10-26 15:44:00.412  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-78559:10-26 15:44:00.415  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-78570:10-26 15:44:01.968 10955 10955 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-78571:10-26 15:44:01.972 10955 10955 I AndroidRuntime: Using default boot image
-78572:10-26 15:44:01.972 10955 10955 I AndroidRuntime: Leaving lock profiling enabled
-78585:10-26 15:44:02.069 10955 10955 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-78630:10-26 15:44:03.083 10955 10955 D AndroidRuntime: Shutting down VM
-78717:10-26 15:44:06.016 10977 10977 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-78718:10-26 15:44:06.019 10977 10977 I AndroidRuntime: Using default boot image
-78719:10-26 15:44:06.019 10977 10977 I AndroidRuntime: Leaving lock profiling enabled
-78732:10-26 15:44:06.091 10977 10977 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-78781:10-26 15:44:07.108 10977 10977 D AndroidRuntime: Shutting down VM
-78858:10-26 15:44:08.119 10997 10997 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-78859:10-26 15:44:08.123 10997 10997 I AndroidRuntime: Using default boot image
-78860:10-26 15:44:08.123 10997 10997 I AndroidRuntime: Leaving lock profiling enabled
-78873:10-26 15:44:08.194 10997 10997 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-78922:10-26 15:44:09.212 10997 10997 D AndroidRuntime: Shutting down VM
-78997:10-26 15:44:10.090   478  4627 D MediaPlayerService: OMX service is not available
-79065:10-26 15:44:10.911  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-79066:10-26 15:44:10.911  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-79074:10-26 15:44:10.914  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-79084:10-26 15:44:13.272 11032 11032 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-79085:10-26 15:44:13.275 11032 11032 I AndroidRuntime: Using default boot image
-79086:10-26 15:44:13.275 11032 11032 I AndroidRuntime: Leaving lock profiling enabled
-79099:10-26 15:44:13.349 11032 11032 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-79145:10-26 15:44:14.366 11032 11032 D AndroidRuntime: Shutting down VM
-79228:10-26 15:44:15.248   478  3052 D MediaPlayerService: OMX service is not available
-79294:10-26 15:44:15.995  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-79295:10-26 15:44:15.995  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-79303:10-26 15:44:16.000  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-79311:10-26 15:44:17.299 11063 11063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-79312:10-26 15:44:17.303 11063 11063 I AndroidRuntime: Using default boot image
-79313:10-26 15:44:17.303 11063 11063 I AndroidRuntime: Leaving lock profiling enabled
-79326:10-26 15:44:17.378 11063 11063 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-79372:10-26 15:44:18.402 11063 11063 D AndroidRuntime: Shutting down VM
-79453:10-26 15:44:19.430 11083 11083 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-79454:10-26 15:44:19.434 11083 11083 I AndroidRuntime: Using default boot image
-79455:10-26 15:44:19.434 11083 11083 I AndroidRuntime: Leaving lock profiling enabled
-79469:10-26 15:44:19.512 11083 11083 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-79514:10-26 15:44:20.527 11083 11083 D AndroidRuntime: Shutting down VM
-79596:10-26 15:44:21.400   478  4486 D MediaPlayerService: OMX service is not available
-79667:10-26 15:44:22.144  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-79668:10-26 15:44:22.144  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-79675:10-26 15:44:22.147  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-79686:10-26 15:44:24.573 11118 11118 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-79687:10-26 15:44:24.576 11118 11118 I AndroidRuntime: Using default boot image
-79688:10-26 15:44:24.576 11118 11118 I AndroidRuntime: Leaving lock profiling enabled
-79701:10-26 15:44:24.649 11118 11118 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-79760:10-26 15:44:25.675 11118 11118 D AndroidRuntime: Shutting down VM
-79828:10-26 15:44:26.566   478  3023 D MediaPlayerService: OMX service is not available
-79897:10-26 15:44:27.212  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-79898:10-26 15:44:27.212  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-79905:10-26 15:44:27.215  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-79912:10-26 15:44:28.612 11150 11150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-79913:10-26 15:44:28.615 11150 11150 I AndroidRuntime: Using default boot image
-79914:10-26 15:44:28.615 11150 11150 I AndroidRuntime: Leaving lock profiling enabled
-79927:10-26 15:44:28.696 11150 11150 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-79986:10-26 15:44:29.715 11150 11150 D AndroidRuntime: Shutting down VM
-80054:10-26 15:44:30.733 11171 11171 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-80055:10-26 15:44:30.736 11171 11171 I AndroidRuntime: Using default boot image
-80056:10-26 15:44:30.736 11171 11171 I AndroidRuntime: Leaving lock profiling enabled
-80069:10-26 15:44:30.809 11171 11171 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-80127:10-26 15:44:31.832 11171 11171 D AndroidRuntime: Shutting down VM
-80197:10-26 15:44:32.702   478  3023 D MediaPlayerService: OMX service is not available
-80267:10-26 15:44:33.348  3196  3196 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
-80268:10-26 15:44:33.348  3196  3196 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
-80276:10-26 15:44:33.351  3196  3196 W MediaPlayer: mediaplayer went away with unhandled events
-80287:10-26 15:44:35.875 11207 11207 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-80288:10-26 15:44:35.878 11207 11207 I AndroidRuntime: Using default boot image
-80289:10-26 15:44:35.878 11207 11207 I AndroidRuntime: Leaving lock profiling enabled
-80302:10-26 15:44:35.948 11207 11207 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-80349:10-26 15:44:36.961 11207 11207 D AndroidRuntime: Shutting down VM
-80431:10-26 15:44:39.893 11230 11230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-80432:10-26 15:44:39.895 11230 11230 I AndroidRuntime: Using default boot image
-80433:10-26 15:44:39.895 11230 11230 I AndroidRuntime: Leaving lock profiling enabled
-80447:10-26 15:44:39.969 11230 11230 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-80491:10-26 15:44:40.985 11230 11230 D AndroidRuntime: Shutting down VM
-80572:10-26 15:44:42.008 11251 11251 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-80573:10-26 15:44:42.011 11251 11251 I AndroidRuntime: Using default boot image
-80574:10-26 15:44:42.011 11251 11251 I AndroidRuntime: Leaving lock profiling enabled
-80587:10-26 15:44:42.083 11251 11251 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-80633:10-26 15:44:43.102 11251 11251 D AndroidRuntime: Shutting down VM
-80713:10-26 15:44:46.037 11274 11274 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-80714:10-26 15:44:46.040 11274 11274 I AndroidRuntime: Using default boot image
-80715:10-26 15:44:46.040 11274 11274 I AndroidRuntime: Leaving lock profiling enabled
-80728:10-26 15:44:46.112 11274 11274 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-80774:10-26 15:44:47.135 11274 11274 D AndroidRuntime: Shutting down VM
-80860:10-26 15:44:54.196 11306 11306 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-80861:10-26 15:44:54.200 11306 11306 I AndroidRuntime: Using default boot image
-80862:10-26 15:44:54.200 11306 11306 I AndroidRuntime: Leaving lock profiling enabled
-80875:10-26 15:44:54.274 11306 11306 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-80925:10-26 15:44:55.301 11306 11306 D AndroidRuntime: Shutting down VM
-81026:10-26 15:44:56.247   523   541 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5d43184 Task{be46fdf #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7fc670f sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{a10179f Task{1d8dc4f #8 type=standard A=10192:net.kravos.jezik}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4b0f420 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{a645249 token=android.os.Binder@2562050})/@0xb30ce77 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-81074:10-26 15:45:00.352 11338 11338 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-81075:10-26 15:45:00.355 11338 11338 I AndroidRuntime: Using default boot image
-81076:10-26 15:45:00.356 11338 11338 I AndroidRuntime: Leaving lock profiling enabled
-81089:10-26 15:45:00.428 11338 11338 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-81146:10-26 15:45:01.458 11338 11338 D AndroidRuntime: Shutting down VM
-81214:10-26 15:45:03.484 11361 11361 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-81215:10-26 15:45:03.487 11361 11361 I AndroidRuntime: Using default boot image
-81216:10-26 15:45:03.487 11361 11361 I AndroidRuntime: Leaving lock profiling enabled
-81229:10-26 15:45:03.565 11361 11361 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-81284:10-26 15:45:04.591 11361 11361 D AndroidRuntime: Shutting down VM
-81376:10-26 15:45:05.517   523   541 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5d43184 Task{be46fdf #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7fc670f sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{a10179f Task{1d8dc4f #8 type=standard A=10192:net.kravos.jezik}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x4b0f420 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{a645249 token=android.os.Binder@2562050})/@0xb30ce77 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-81435:10-26 15:45:14.605 11408 11408 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-81436:10-26 15:45:14.608 11408 11408 I AndroidRuntime: Using default boot image
-81437:10-26 15:45:14.608 11408 11408 I AndroidRuntime: Leaving lock profiling enabled
-81450:10-26 15:45:14.682 11408 11408 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-81508:10-26 15:45:15.708 11408 11408 D AndroidRuntime: Shutting down VM
-81680:10-26 15:45:25.955 11468 11468 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-81681:10-26 15:45:25.958 11468 11468 I AndroidRuntime: Using default boot image
-81682:10-26 15:45:25.958 11468 11468 I AndroidRuntime: Leaving lock profiling enabled
-81695:10-26 15:45:26.028 11468 11468 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-81794:10-26 15:45:27.056 11468 11468 D AndroidRuntime: Shutting down VM
+69386:11-28 20:56:11.428  9314  9314 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+69387:11-28 20:56:11.432  9314  9314 I AndroidRuntime: Using default boot image
+69388:11-28 20:56:11.432  9314  9314 I AndroidRuntime: Leaving lock profiling enabled
+69401:11-28 20:56:11.513  9314  9314 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+69453:11-28 20:56:12.530  9314  9314 D AndroidRuntime: Shutting down VM
+69532:11-28 20:56:15.482  9335  9335 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+69533:11-28 20:56:15.486  9335  9335 I AndroidRuntime: Using default boot image
+69534:11-28 20:56:15.486  9335  9335 I AndroidRuntime: Leaving lock profiling enabled
+69547:11-28 20:56:15.570  9335  9335 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+69613:11-28 20:56:16.597  9335  9335 D AndroidRuntime: Shutting down VM
+69672:11-28 20:56:17.639  9356  9356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+69673:11-28 20:56:17.643  9356  9356 I AndroidRuntime: Using default boot image
+69674:11-28 20:56:17.643  9356  9356 I AndroidRuntime: Leaving lock profiling enabled
+69687:11-28 20:56:17.725  9356  9356 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+69738:11-28 20:56:18.741  9356  9356 D AndroidRuntime: Shutting down VM
+69815:11-28 20:56:19.637   471  3454 D MediaPlayerService: OMX service is not available
+69886:11-28 20:56:20.686  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+69887:11-28 20:56:20.686  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+69895:11-28 20:56:20.691  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+69906:11-28 20:56:22.847  9401  9401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+69907:11-28 20:56:22.851  9401  9401 I AndroidRuntime: Using default boot image
+69908:11-28 20:56:22.851  9401  9401 I AndroidRuntime: Leaving lock profiling enabled
+69921:11-28 20:56:22.932  9401  9401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+69973:11-28 20:56:23.952  9401  9401 D AndroidRuntime: Shutting down VM
+70056:11-28 20:56:26.910  9423  9423 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+70057:11-28 20:56:26.914  9423  9423 I AndroidRuntime: Using default boot image
+70058:11-28 20:56:26.914  9423  9423 I AndroidRuntime: Leaving lock profiling enabled
+70071:11-28 20:56:26.996  9423  9423 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+70131:11-28 20:56:28.021  9423  9423 D AndroidRuntime: Shutting down VM
+70198:11-28 20:56:29.063  9443  9443 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+70199:11-28 20:56:29.067  9443  9443 I AndroidRuntime: Using default boot image
+70200:11-28 20:56:29.067  9443  9443 I AndroidRuntime: Leaving lock profiling enabled
+70213:11-28 20:56:29.145  9443  9443 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+70262:11-28 20:56:30.165  9443  9443 D AndroidRuntime: Shutting down VM
+70357:11-28 20:56:37.664  9473  9473 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+70358:11-28 20:56:37.667  9473  9473 I AndroidRuntime: Using default boot image
+70359:11-28 20:56:37.667  9473  9473 I AndroidRuntime: Leaving lock profiling enabled
+70372:11-28 20:56:37.751  9473  9473 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+70431:11-28 20:56:38.785  9473  9473 D AndroidRuntime: Shutting down VM
+70501:11-28 20:56:39.678   522  1901 D CoreBackPreview: Window{491e20f u0 net.kravos.jezik/net.kravos.jezik.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@194902b, mPriority=0, mIsAnimationCallback=false}
+70502:11-28 20:56:39.713   522   595 I ImeTracker: net.kravos.jezik:7812b878: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+70503:11-28 20:56:39.713   522   595 I ImeTracker: net.kravos.jezik:7812b878: onCancelled at PHASE_SERVER_SHOULD_HIDE
+70506:11-28 20:56:39.716  1532  1532 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.jezik fieldId=0 fieldName=null extras=null}, false)
+70519:11-28 20:56:43.847  9501  9501 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+70520:11-28 20:56:43.850  9501  9501 I AndroidRuntime: Using default boot image
+70521:11-28 20:56:43.850  9501  9501 I AndroidRuntime: Leaving lock profiling enabled
+70535:11-28 20:56:43.930  9501  9501 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+70580:11-28 20:56:44.950  9501  9501 D AndroidRuntime: Shutting down VM
+70659:11-28 20:56:45.842   522  1903 D CoreBackPreview: Window{491e20f u0 net.kravos.jezik/net.kravos.jezik.ui.MainActivity}: Setting back callback null
+70660:11-28 20:56:45.844   522  1903 W InputManager-JNI: Input channel object '491e20f net.kravos.jezik/net.kravos.jezik.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+70666:11-28 20:56:45.863   471   471 D MediaPlayerService: OMX service is not available
+70671:11-28 20:56:45.873   522  1985 I ImeTracker: net.kravos.jezik:8f60d5a1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+70672:11-28 20:56:45.873   522  1985 I ImeTracker: net.kravos.jezik:8f60d5a1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+70676:11-28 20:56:45.876  1532  1532 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.jezik fieldId=0 fieldName=null extras=null}, false)
+70742:11-28 20:56:47.647  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+70743:11-28 20:56:47.647  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+70751:11-28 20:56:47.650  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+70759:11-28 20:56:50.910  9532  9532 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+70760:11-28 20:56:50.913  9532  9532 I AndroidRuntime: Using default boot image
+70761:11-28 20:56:50.913  9532  9532 I AndroidRuntime: Leaving lock profiling enabled
+70774:11-28 20:56:50.992  9532  9532 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+70829:11-28 20:56:52.020  9532  9532 D AndroidRuntime: Shutting down VM
+70908:11-28 20:56:53.070  9552  9552 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+70909:11-28 20:56:53.074  9552  9552 I AndroidRuntime: Using default boot image
+70910:11-28 20:56:53.074  9552  9552 I AndroidRuntime: Leaving lock profiling enabled
+70923:11-28 20:56:53.151  9552  9552 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+70981:11-28 20:56:54.170  9552  9552 D AndroidRuntime: Shutting down VM
+71047:11-28 20:56:55.065   471  3250 D MediaPlayerService: OMX service is not available
+71113:11-28 20:56:57.124  9582  9582 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+71114:11-28 20:56:57.128  9582  9582 I AndroidRuntime: Using default boot image
+71115:11-28 20:56:57.128  9582  9582 I AndroidRuntime: Leaving lock profiling enabled
+71128:11-28 20:56:57.207  9582  9582 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+71171:11-28 20:56:57.663  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+71172:11-28 20:56:57.663  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+71179:11-28 20:56:57.666  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+71192:11-28 20:56:58.221  9582  9582 D AndroidRuntime: Shutting down VM
+71313:11-28 20:56:59.149  9606  9606 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+71314:11-28 20:56:59.152  9606  9606 I AndroidRuntime: Using default boot image
+71315:11-28 20:56:59.152  9606  9606 I AndroidRuntime: Leaving lock profiling enabled
+71328:11-28 20:56:59.231  9606  9606 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+71401:11-28 20:57:00.254  9606  9606 D AndroidRuntime: Shutting down VM
+71519:11-28 20:57:01.147   471  3250 D MediaPlayerService: OMX service is not available
+71590:11-28 20:57:03.183  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+71591:11-28 20:57:03.183  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+71598:11-28 20:57:03.188  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+71600:11-28 20:57:03.205  9650  9650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+71601:11-28 20:57:03.209  9650  9650 I AndroidRuntime: Using default boot image
+71602:11-28 20:57:03.209  9650  9650 I AndroidRuntime: Leaving lock profiling enabled
+71619:11-28 20:57:03.287  9650  9650 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+71676:11-28 20:57:04.308  9650  9650 D AndroidRuntime: Shutting down VM
+71741:11-28 20:57:05.234  9668  9668 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+71742:11-28 20:57:05.237  9668  9668 I AndroidRuntime: Using default boot image
+71743:11-28 20:57:05.237  9668  9668 I AndroidRuntime: Leaving lock profiling enabled
+71756:11-28 20:57:05.318  9668  9668 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+71819:11-28 20:57:06.336  9668  9668 D AndroidRuntime: Shutting down VM
+71881:11-28 20:57:07.231   471  3250 D MediaPlayerService: OMX service is not available
+71953:11-28 20:57:08.193  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+71954:11-28 20:57:08.193  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+71962:11-28 20:57:08.198  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+71967:11-28 20:57:09.295  9699  9699 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+71968:11-28 20:57:09.299  9699  9699 I AndroidRuntime: Using default boot image
+71969:11-28 20:57:09.299  9699  9699 I AndroidRuntime: Leaving lock profiling enabled
+71982:11-28 20:57:09.378  9699  9699 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+72027:11-28 20:57:10.394  9699  9699 D AndroidRuntime: Shutting down VM
+72104:11-28 20:57:11.327  9716  9716 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+72105:11-28 20:57:11.330  9716  9716 I AndroidRuntime: Using default boot image
+72106:11-28 20:57:11.330  9716  9716 I AndroidRuntime: Leaving lock profiling enabled
+72119:11-28 20:57:11.407  9716  9716 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+72170:11-28 20:57:12.424  9716  9716 D AndroidRuntime: Shutting down VM
+72249:11-28 20:57:13.316   471  3250 D MediaPlayerService: OMX service is not available
+72321:11-28 20:57:14.445  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+72322:11-28 20:57:14.445  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+72329:11-28 20:57:14.448  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+72335:11-28 20:57:15.380  9748  9748 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+72336:11-28 20:57:15.383  9748  9748 I AndroidRuntime: Using default boot image
+72337:11-28 20:57:15.383  9748  9748 I AndroidRuntime: Leaving lock profiling enabled
+72350:11-28 20:57:15.462  9748  9748 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+72396:11-28 20:57:16.482  9748  9748 D AndroidRuntime: Shutting down VM
+72479:11-28 20:57:17.535  9768  9768 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+72480:11-28 20:57:17.538  9768  9768 I AndroidRuntime: Using default boot image
+72481:11-28 20:57:17.538  9768  9768 I AndroidRuntime: Leaving lock profiling enabled
+72494:11-28 20:57:17.617  9768  9768 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+72552:11-28 20:57:18.635  9768  9768 D AndroidRuntime: Shutting down VM
+72623:11-28 20:57:19.548   471   471 D MediaPlayerService: OMX service is not available
+72692:11-28 20:57:21.262  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+72693:11-28 20:57:21.262  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+72701:11-28 20:57:21.267  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+72706:11-28 20:57:21.601  9799  9799 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+72707:11-28 20:57:21.605  9799  9799 I AndroidRuntime: Using default boot image
+72708:11-28 20:57:21.605  9799  9799 I AndroidRuntime: Leaving lock profiling enabled
+72721:11-28 20:57:21.684  9799  9799 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+72774:11-28 20:57:22.711  9799  9799 D AndroidRuntime: Shutting down VM
+72845:11-28 20:57:23.637  9816  9816 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+72846:11-28 20:57:23.641  9816  9816 I AndroidRuntime: Using default boot image
+72847:11-28 20:57:23.641  9816  9816 I AndroidRuntime: Leaving lock profiling enabled
+72860:11-28 20:57:23.726  9816  9816 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+72915:11-28 20:57:24.758  9816  9816 D AndroidRuntime: Shutting down VM
+72992:11-28 20:57:27.717  9837  9837 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+72993:11-28 20:57:27.721  9837  9837 I AndroidRuntime: Using default boot image
+72994:11-28 20:57:27.721  9837  9837 I AndroidRuntime: Leaving lock profiling enabled
+73007:11-28 20:57:27.801  9837  9837 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+73054:11-28 20:57:28.820  9837  9837 D AndroidRuntime: Shutting down VM
+73129:11-28 20:57:29.755  9854  9854 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+73130:11-28 20:57:29.759  9854  9854 I AndroidRuntime: Using default boot image
+73131:11-28 20:57:29.759  9854  9854 I AndroidRuntime: Leaving lock profiling enabled
+73144:11-28 20:57:29.844  9854  9854 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+73201:11-28 20:57:30.871  9854  9854 D AndroidRuntime: Shutting down VM
+73269:11-28 20:57:31.766   471  3250 D MediaPlayerService: OMX service is not available
+73339:11-28 20:57:33.822  9884  9884 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+73340:11-28 20:57:33.825  9884  9884 I AndroidRuntime: Using default boot image
+73341:11-28 20:57:33.825  9884  9884 I AndroidRuntime: Leaving lock profiling enabled
+73354:11-28 20:57:33.906  9884  9884 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+73389:11-28 20:57:33.917  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+73390:11-28 20:57:33.917  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+73404:11-28 20:57:33.926  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+73425:11-28 20:57:34.934  9884  9884 D AndroidRuntime: Shutting down VM
+73490:11-28 20:57:35.865  9902  9902 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+73491:11-28 20:57:35.868  9902  9902 I AndroidRuntime: Using default boot image
+73492:11-28 20:57:35.868  9902  9902 I AndroidRuntime: Leaving lock profiling enabled
+73505:11-28 20:57:35.951  9902  9902 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+73564:11-28 20:57:36.968  9902  9902 D AndroidRuntime: Shutting down VM
+73632:11-28 20:57:37.863   471   471 D MediaPlayerService: OMX service is not available
+73697:11-28 20:57:39.364  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+73698:11-28 20:57:39.364  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+73705:11-28 20:57:39.368  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+73715:11-28 20:57:39.920  9933  9933 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+73716:11-28 20:57:39.923  9933  9933 I AndroidRuntime: Using default boot image
+73717:11-28 20:57:39.923  9933  9933 I AndroidRuntime: Leaving lock profiling enabled
+73730:11-28 20:57:40.003  9933  9933 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+73790:11-28 20:57:41.029  9933  9933 D AndroidRuntime: Shutting down VM
+73860:11-28 20:57:42.074  9953  9953 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+73861:11-28 20:57:42.078  9953  9953 I AndroidRuntime: Using default boot image
+73862:11-28 20:57:42.078  9953  9953 I AndroidRuntime: Leaving lock profiling enabled
+73875:11-28 20:57:42.156  9953  9953 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+73923:11-28 20:57:43.176  9953  9953 D AndroidRuntime: Shutting down VM
+74002:11-28 20:57:44.063   471   471 D MediaPlayerService: OMX service is not available
+74072:11-28 20:57:45.462  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+74073:11-28 20:57:45.462  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+74081:11-28 20:57:45.466  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+74086:11-28 20:57:46.122  9984  9984 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+74087:11-28 20:57:46.125  9984  9984 I AndroidRuntime: Using default boot image
+74088:11-28 20:57:46.125  9984  9984 I AndroidRuntime: Leaving lock profiling enabled
+74101:11-28 20:57:46.208  9984  9984 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+74150:11-28 20:57:47.235  9984  9984 D AndroidRuntime: Shutting down VM
+74222:11-28 20:57:48.163 10000 10000 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+74223:11-28 20:57:48.167 10000 10000 I AndroidRuntime: Using default boot image
+74224:11-28 20:57:48.167 10000 10000 I AndroidRuntime: Leaving lock profiling enabled
+74237:11-28 20:57:48.247 10000 10000 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+74291:11-28 20:57:49.268 10000 10000 D AndroidRuntime: Shutting down VM
+74367:11-28 20:57:52.222 10021 10021 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+74368:11-28 20:57:52.225 10021 10021 I AndroidRuntime: Using default boot image
+74369:11-28 20:57:52.225 10021 10021 I AndroidRuntime: Leaving lock profiling enabled
+74382:11-28 20:57:52.304 10021 10021 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+74428:11-28 20:57:53.323 10021 10021 D AndroidRuntime: Shutting down VM
+74505:11-28 20:57:54.244 10039 10039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+74506:11-28 20:57:54.247 10039 10039 I AndroidRuntime: Using default boot image
+74507:11-28 20:57:54.247 10039 10039 I AndroidRuntime: Leaving lock profiling enabled
+74520:11-28 20:57:54.327 10039 10039 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+74622:11-28 20:57:55.360 10039 10039 D AndroidRuntime: Shutting down VM
+74644:11-28 20:57:56.247   471  3250 D MediaPlayerService: OMX service is not available
+74717:11-28 20:57:57.387  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+74718:11-28 20:57:57.387  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+74726:11-28 20:57:57.390  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+74731:11-28 20:57:58.308 10070 10070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+74732:11-28 20:57:58.311 10070 10070 I AndroidRuntime: Using default boot image
+74733:11-28 20:57:58.311 10070 10070 I AndroidRuntime: Leaving lock profiling enabled
+74746:11-28 20:57:58.389 10070 10070 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+74792:11-28 20:57:59.410 10070 10070 D AndroidRuntime: Shutting down VM
+74875:11-28 20:58:00.342 10086 10086 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+74876:11-28 20:58:00.345 10086 10086 I AndroidRuntime: Using default boot image
+74877:11-28 20:58:00.345 10086 10086 I AndroidRuntime: Leaving lock profiling enabled
+74890:11-28 20:58:00.422 10086 10086 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+74936:11-28 20:58:01.436 10086 10086 D AndroidRuntime: Shutting down VM
+75018:11-28 20:58:02.330   471   471 D MediaPlayerService: OMX service is not available
+75086:11-28 20:58:04.385 10118 10118 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+75087:11-28 20:58:04.389 10118 10118 I AndroidRuntime: Using default boot image
+75088:11-28 20:58:04.389 10118 10118 I AndroidRuntime: Leaving lock profiling enabled
+75101:11-28 20:58:04.467 10118 10118 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+75144:11-28 20:58:05.370  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+75145:11-28 20:58:05.370  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+75153:11-28 20:58:05.374  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+75162:11-28 20:58:05.488 10118 10118 D AndroidRuntime: Shutting down VM
+75388:11-28 20:58:06.516 10139 10139 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+75389:11-28 20:58:06.519 10139 10139 I AndroidRuntime: Using default boot image
+75390:11-28 20:58:06.519 10139 10139 I AndroidRuntime: Leaving lock profiling enabled
+75407:11-28 20:58:06.596 10139 10139 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+75518:11-28 20:58:07.625 10139 10139 D AndroidRuntime: Shutting down VM
+75590:11-28 20:58:10.562 10188 10188 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+75591:11-28 20:58:10.565 10188 10188 I AndroidRuntime: Using default boot image
+75592:11-28 20:58:10.565 10188 10188 I AndroidRuntime: Leaving lock profiling enabled
+75605:11-28 20:58:10.638 10188 10188 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+75651:11-28 20:58:11.658 10188 10188 D AndroidRuntime: Shutting down VM
+75730:11-28 20:58:12.675 10208 10208 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+75731:11-28 20:58:12.680 10208 10208 I AndroidRuntime: Using default boot image
+75732:11-28 20:58:12.680 10208 10208 I AndroidRuntime: Leaving lock profiling enabled
+75747:11-28 20:58:12.755 10208 10208 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+75797:11-28 20:58:13.773 10208 10208 D AndroidRuntime: Shutting down VM
+75877:11-28 20:58:18.816 10233 10233 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+75878:11-28 20:58:18.819 10233 10233 I AndroidRuntime: Using default boot image
+75879:11-28 20:58:18.819 10233 10233 I AndroidRuntime: Leaving lock profiling enabled
+75892:11-28 20:58:18.892 10233 10233 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+75943:11-28 20:58:19.912 10233 10233 D AndroidRuntime: Shutting down VM
+76024:11-28 20:58:25.523 10265 10265 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+76025:11-28 20:58:25.526 10265 10265 I AndroidRuntime: Using default boot image
+76026:11-28 20:58:25.526 10265 10265 I AndroidRuntime: Leaving lock profiling enabled
+76039:11-28 20:58:25.599 10265 10265 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+76100:11-28 20:58:26.637 10265 10265 D AndroidRuntime: Shutting down VM
+76182:11-28 20:58:36.258 10306 10306 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+76183:11-28 20:58:36.261 10306 10306 I AndroidRuntime: Using default boot image
+76184:11-28 20:58:36.261 10306 10306 I AndroidRuntime: Leaving lock profiling enabled
+76197:11-28 20:58:36.335 10306 10306 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+76262:11-28 20:58:37.367 10306 10306 D AndroidRuntime: Shutting down VM
+76468:11-28 20:58:39.330   522   541 V WindowManager:     info={id=6 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{89f8081 Task{c1bd1ae #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe267b25 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{9d73526 Task{b08b81 #8 type=standard A=10192:net.kravos.jezik}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x51d5905 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7c2e12c token=android.os.Binder@a9b7500})/@0x863f329 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+76637:11-28 20:58:42.422 10360 10360 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+76638:11-28 20:58:42.425 10360 10360 I AndroidRuntime: Using default boot image
+76639:11-28 20:58:42.425 10360 10360 I AndroidRuntime: Leaving lock profiling enabled
+76653:11-28 20:58:42.498 10360 10360 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+76699:11-28 20:58:43.519 10360 10360 D AndroidRuntime: Shutting down VM
+76781:11-28 20:58:49.462 10384 10384 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+76782:11-28 20:58:49.465 10384 10384 I AndroidRuntime: Using default boot image
+76783:11-28 20:58:49.465 10384 10384 I AndroidRuntime: Leaving lock profiling enabled
+76796:11-28 20:58:49.533 10384 10384 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+76851:11-28 20:58:50.552 10384 10384 D AndroidRuntime: Shutting down VM
+76926:11-28 20:58:51.559 10404 10404 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+76927:11-28 20:58:51.561 10404 10404 I AndroidRuntime: Using default boot image
+76928:11-28 20:58:51.561 10404 10404 I AndroidRuntime: Leaving lock profiling enabled
+76941:11-28 20:58:51.633 10404 10404 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+76993:11-28 20:58:52.650 10404 10404 D AndroidRuntime: Shutting down VM
+77067:11-28 20:58:53.521   471   471 D MediaPlayerService: OMX service is not available
+77139:11-28 20:58:54.289  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+77140:11-28 20:58:54.289  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+77146:11-28 20:58:54.292  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+77159:11-28 20:58:56.706 10440 10440 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+77160:11-28 20:58:56.709 10440 10440 I AndroidRuntime: Using default boot image
+77161:11-28 20:58:56.709 10440 10440 I AndroidRuntime: Leaving lock profiling enabled
+77175:11-28 20:58:56.781 10440 10440 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+77305:11-28 20:58:57.798 10440 10440 D AndroidRuntime: Shutting down VM
+77385:11-28 20:59:00.728 10470 10470 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+77386:11-28 20:59:00.731 10470 10470 I AndroidRuntime: Using default boot image
+77387:11-28 20:59:00.731 10470 10470 I AndroidRuntime: Leaving lock profiling enabled
+77400:11-28 20:59:00.802 10470 10470 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+77460:11-28 20:59:01.820 10470 10470 D AndroidRuntime: Shutting down VM
+77528:11-28 20:59:02.842 10492 10492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+77529:11-28 20:59:02.845 10492 10492 I AndroidRuntime: Using default boot image
+77530:11-28 20:59:02.845 10492 10492 I AndroidRuntime: Leaving lock profiling enabled
+77543:11-28 20:59:02.916 10492 10492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+77594:11-28 20:59:03.939 10492 10492 D AndroidRuntime: Shutting down VM
+77670:11-28 20:59:04.815   471  3250 D MediaPlayerService: OMX service is not available
+77741:11-28 20:59:05.864  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+77742:11-28 20:59:05.864  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+77749:11-28 20:59:05.867  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+77760:11-28 20:59:08.004 10527 10527 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+77761:11-28 20:59:08.008 10527 10527 I AndroidRuntime: Using default boot image
+77762:11-28 20:59:08.008 10527 10527 I AndroidRuntime: Leaving lock profiling enabled
+77776:11-28 20:59:08.086 10527 10527 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+77823:11-28 20:59:09.107 10527 10527 D AndroidRuntime: Shutting down VM
+77906:11-28 20:59:12.048 10548 10548 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+77907:11-28 20:59:12.051 10548 10548 I AndroidRuntime: Using default boot image
+77908:11-28 20:59:12.051 10548 10548 I AndroidRuntime: Leaving lock profiling enabled
+77921:11-28 20:59:12.123 10548 10548 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+77972:11-28 20:59:13.136 10548 10548 D AndroidRuntime: Shutting down VM
+78048:11-28 20:59:14.160 10569 10569 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+78049:11-28 20:59:14.163 10569 10569 I AndroidRuntime: Using default boot image
+78050:11-28 20:59:14.163 10569 10569 I AndroidRuntime: Leaving lock profiling enabled
+78063:11-28 20:59:14.244 10569 10569 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+78119:11-28 20:59:15.261 10569 10569 D AndroidRuntime: Shutting down VM
+78187:11-28 20:59:16.141   471  3250 D MediaPlayerService: OMX service is not available
+78253:11-28 20:59:17.044  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+78254:11-28 20:59:17.044  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+78262:11-28 20:59:17.048  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+78272:11-28 20:59:19.341 10605 10605 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+78273:11-28 20:59:19.344 10605 10605 I AndroidRuntime: Using default boot image
+78274:11-28 20:59:19.344 10605 10605 I AndroidRuntime: Leaving lock profiling enabled
+78287:11-28 20:59:19.424 10605 10605 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+78337:11-28 20:59:20.444 10605 10605 D AndroidRuntime: Shutting down VM
+78417:11-28 20:59:23.384 10626 10626 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+78418:11-28 20:59:23.387 10626 10626 I AndroidRuntime: Using default boot image
+78419:11-28 20:59:23.387 10626 10626 I AndroidRuntime: Leaving lock profiling enabled
+78432:11-28 20:59:23.461 10626 10626 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+78482:11-28 20:59:24.489 10626 10626 D AndroidRuntime: Shutting down VM
+78557:11-28 20:59:25.514 10646 10646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+78558:11-28 20:59:25.517 10646 10646 I AndroidRuntime: Using default boot image
+78559:11-28 20:59:25.517 10646 10646 I AndroidRuntime: Leaving lock profiling enabled
+78572:11-28 20:59:25.592 10646 10646 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+78630:11-28 20:59:26.609 10646 10646 D AndroidRuntime: Shutting down VM
+78696:11-28 20:59:27.488   471  3279 D MediaPlayerService: OMX service is not available
+78767:11-28 20:59:28.343  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+78768:11-28 20:59:28.343  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+78776:11-28 20:59:28.346  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+78786:11-28 20:59:30.675 10682 10682 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+78787:11-28 20:59:30.679 10682 10682 I AndroidRuntime: Using default boot image
+78788:11-28 20:59:30.679 10682 10682 I AndroidRuntime: Leaving lock profiling enabled
+78801:11-28 20:59:30.756 10682 10682 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+78848:11-28 20:59:31.770 10682 10682 D AndroidRuntime: Shutting down VM
+78930:11-28 20:59:32.666   471  3232 D MediaPlayerService: OMX service is not available
+78995:11-28 20:59:33.212  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+78996:11-28 20:59:33.212  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+79009:11-28 20:59:34.707 10713 10713 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+79010:11-28 20:59:34.710 10713 10713 I AndroidRuntime: Using default boot image
+79011:11-28 20:59:34.710 10713 10713 I AndroidRuntime: Leaving lock profiling enabled
+79024:11-28 20:59:34.784 10713 10713 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+79071:11-28 20:59:35.801 10713 10713 D AndroidRuntime: Shutting down VM
+79151:11-28 20:59:36.823 10733 10733 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+79152:11-28 20:59:36.826 10733 10733 I AndroidRuntime: Using default boot image
+79153:11-28 20:59:36.826 10733 10733 I AndroidRuntime: Leaving lock profiling enabled
+79166:11-28 20:59:36.902 10733 10733 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+79218:11-28 20:59:37.927 10733 10733 D AndroidRuntime: Shutting down VM
+79294:11-28 20:59:38.801   471  3232 D MediaPlayerService: OMX service is not available
+79364:11-28 20:59:39.346  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+79365:11-28 20:59:39.346  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+79382:11-28 20:59:41.988 10768 10768 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+79383:11-28 20:59:41.991 10768 10768 I AndroidRuntime: Using default boot image
+79384:11-28 20:59:41.991 10768 10768 I AndroidRuntime: Leaving lock profiling enabled
+79397:11-28 20:59:42.072 10768 10768 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+79452:11-28 20:59:43.094 10768 10768 D AndroidRuntime: Shutting down VM
+79526:11-28 20:59:43.981   471  3232 D MediaPlayerService: OMX service is not available
+79596:11-28 20:59:44.999  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+79597:11-28 20:59:44.999  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+79604:11-28 20:59:45.002  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+79610:11-28 20:59:46.028 10800 10800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+79611:11-28 20:59:46.030 10800 10800 I AndroidRuntime: Using default boot image
+79612:11-28 20:59:46.030 10800 10800 I AndroidRuntime: Leaving lock profiling enabled
+79625:11-28 20:59:46.105 10800 10800 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+79674:11-28 20:59:47.120 10800 10800 D AndroidRuntime: Shutting down VM
+79751:11-28 20:59:48.137 10821 10821 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+79752:11-28 20:59:48.140 10821 10821 I AndroidRuntime: Using default boot image
+79753:11-28 20:59:48.140 10821 10821 I AndroidRuntime: Leaving lock profiling enabled
+79766:11-28 20:59:48.212 10821 10821 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+79825:11-28 20:59:49.239 10821 10821 D AndroidRuntime: Shutting down VM
+79890:11-28 20:59:50.112   471  3232 D MediaPlayerService: OMX service is not available
+79962:11-28 20:59:51.134  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+79963:11-28 20:59:51.134  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+79971:11-28 20:59:51.138  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+79982:11-28 20:59:53.293 10856 10856 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+79983:11-28 20:59:53.296 10856 10856 I AndroidRuntime: Using default boot image
+79984:11-28 20:59:53.296 10856 10856 I AndroidRuntime: Leaving lock profiling enabled
+79997:11-28 20:59:53.371 10856 10856 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+80059:11-28 20:59:54.397 10856 10856 D AndroidRuntime: Shutting down VM
+80123:11-28 20:59:55.280   471  3698 D MediaPlayerService: OMX service is not available
+80190:11-28 20:59:56.100  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+80191:11-28 20:59:56.100  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+80198:11-28 20:59:56.102  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+80208:11-28 20:59:57.323 10888 10888 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+80209:11-28 20:59:57.326 10888 10888 I AndroidRuntime: Using default boot image
+80210:11-28 20:59:57.326 10888 10888 I AndroidRuntime: Leaving lock profiling enabled
+80223:11-28 20:59:57.397 10888 10888 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+80280:11-28 20:59:58.412 10888 10888 D AndroidRuntime: Shutting down VM
+80349:11-28 20:59:59.425 10909 10909 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+80350:11-28 20:59:59.427 10909 10909 I AndroidRuntime: Using default boot image
+80351:11-28 20:59:59.427 10909 10909 I AndroidRuntime: Leaving lock profiling enabled
+80364:11-28 20:59:59.496 10909 10909 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+80521:11-28 21:00:00.521 10909 10909 D AndroidRuntime: Shutting down VM
+80586:11-28 21:00:01.398   471  3232 D MediaPlayerService: OMX service is not available
+80655:11-28 21:00:02.227  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+80656:11-28 21:00:02.227  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+80664:11-28 21:00:02.230  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+80675:11-28 21:00:04.575 10967 10967 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+80676:11-28 21:00:04.578 10967 10967 I AndroidRuntime: Using default boot image
+80677:11-28 21:00:04.578 10967 10967 I AndroidRuntime: Leaving lock profiling enabled
+80690:11-28 21:00:04.650 10967 10967 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+80737:11-28 21:00:05.669 10967 10967 D AndroidRuntime: Shutting down VM
+80821:11-28 21:00:08.604 10988 10988 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+80822:11-28 21:00:08.607 10988 10988 I AndroidRuntime: Using default boot image
+80823:11-28 21:00:08.607 10988 10988 I AndroidRuntime: Leaving lock profiling enabled
+80836:11-28 21:00:08.681 10988 10988 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+80881:11-28 21:00:09.707 10988 10988 D AndroidRuntime: Shutting down VM
+80963:11-28 21:00:10.720 11008 11008 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+80964:11-28 21:00:10.723 11008 11008 I AndroidRuntime: Using default boot image
+80965:11-28 21:00:10.723 11008 11008 I AndroidRuntime: Leaving lock profiling enabled
+80978:11-28 21:00:10.794 11008 11008 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+81038:11-28 21:00:11.813 11008 11008 D AndroidRuntime: Shutting down VM
+81104:11-28 21:00:12.688   471  3698 D MediaPlayerService: OMX service is not available
+81173:11-28 21:00:13.493  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+81174:11-28 21:00:13.493  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+81181:11-28 21:00:13.496  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+81192:11-28 21:00:15.860 11043 11043 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+81193:11-28 21:00:15.863 11043 11043 I AndroidRuntime: Using default boot image
+81194:11-28 21:00:15.863 11043 11043 I AndroidRuntime: Leaving lock profiling enabled
+81207:11-28 21:00:15.934 11043 11043 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+81253:11-28 21:00:16.953 11043 11043 D AndroidRuntime: Shutting down VM
+81337:11-28 21:00:19.885 11064 11064 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+81338:11-28 21:00:19.888 11064 11064 I AndroidRuntime: Using default boot image
+81339:11-28 21:00:19.888 11064 11064 I AndroidRuntime: Leaving lock profiling enabled
+81352:11-28 21:00:19.959 11064 11064 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+81399:11-28 21:00:20.981 11064 11064 D AndroidRuntime: Shutting down VM
+81478:11-28 21:00:21.990 11084 11084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+81479:11-28 21:00:21.993 11084 11084 I AndroidRuntime: Using default boot image
+81480:11-28 21:00:21.993 11084 11084 I AndroidRuntime: Leaving lock profiling enabled
+81494:11-28 21:00:22.072 11084 11084 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+81553:11-28 21:00:23.086 11084 11084 D AndroidRuntime: Shutting down VM
+81618:11-28 21:00:23.957   471  3232 D MediaPlayerService: OMX service is not available
+81686:11-28 21:00:24.608  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+81687:11-28 21:00:24.608  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+81691:11-28 21:00:24.611  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+81705:11-28 21:00:27.134 11119 11119 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+81706:11-28 21:00:27.137 11119 11119 I AndroidRuntime: Using default boot image
+81707:11-28 21:00:27.137 11119 11119 I AndroidRuntime: Leaving lock profiling enabled
+81720:11-28 21:00:27.213 11119 11119 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+81781:11-28 21:00:28.243 11119 11119 D AndroidRuntime: Shutting down VM
+81850:11-28 21:00:31.174 11140 11140 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+81851:11-28 21:00:31.177 11140 11140 I AndroidRuntime: Using default boot image
+81852:11-28 21:00:31.177 11140 11140 I AndroidRuntime: Leaving lock profiling enabled
+81865:11-28 21:00:31.251 11140 11140 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+81921:11-28 21:00:32.273 11140 11140 D AndroidRuntime: Shutting down VM
+81991:11-28 21:00:33.289 11161 11161 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+81992:11-28 21:00:33.291 11161 11161 I AndroidRuntime: Using default boot image
+81993:11-28 21:00:33.291 11161 11161 I AndroidRuntime: Leaving lock profiling enabled
+82006:11-28 21:00:33.362 11161 11161 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+82057:11-28 21:00:34.377 11161 11161 D AndroidRuntime: Shutting down VM
+82131:11-28 21:00:35.250   471  3698 D MediaPlayerService: OMX service is not available
+82202:11-28 21:00:35.947  2717  2717 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+82203:11-28 21:00:35.947  2717  2717 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+82211:11-28 21:00:35.951  2717  2717 W MediaPlayer: mediaplayer went away with unhandled events
+82221:11-28 21:00:38.429 11196 11196 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+82222:11-28 21:00:38.432 11196 11196 I AndroidRuntime: Using default boot image
+82223:11-28 21:00:38.432 11196 11196 I AndroidRuntime: Leaving lock profiling enabled
+82236:11-28 21:00:38.503 11196 11196 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+82283:11-28 21:00:39.522 11196 11196 D AndroidRuntime: Shutting down VM
+82367:11-28 21:00:42.450 11218 11218 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+82368:11-28 21:00:42.453 11218 11218 I AndroidRuntime: Using default boot image
+82369:11-28 21:00:42.453 11218 11218 I AndroidRuntime: Leaving lock profiling enabled
+82382:11-28 21:00:42.525 11218 11218 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+82439:11-28 21:00:43.544 11218 11218 D AndroidRuntime: Shutting down VM
+82508:11-28 21:00:44.563 11239 11239 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+82509:11-28 21:00:44.566 11239 11239 I AndroidRuntime: Using default boot image
+82510:11-28 21:00:44.566 11239 11239 I AndroidRuntime: Leaving lock profiling enabled
+82523:11-28 21:00:44.636 11239 11239 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+82577:11-28 21:00:45.652 11239 11239 D AndroidRuntime: Shutting down VM
+82646:11-28 21:00:48.593 11260 11260 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+82647:11-28 21:00:48.596 11260 11260 I AndroidRuntime: Using default boot image
+82648:11-28 21:00:48.596 11260 11260 I AndroidRuntime: Leaving lock profiling enabled
+82661:11-28 21:00:48.666 11260 11260 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+82721:11-28 21:00:49.695 11260 11260 D AndroidRuntime: Shutting down VM
+82795:11-28 21:00:56.763 11292 11292 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+82796:11-28 21:00:56.766 11292 11292 I AndroidRuntime: Using default boot image
+82797:11-28 21:00:56.766 11292 11292 I AndroidRuntime: Leaving lock profiling enabled
+82810:11-28 21:00:56.835 11292 11292 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+82867:11-28 21:00:57.864 11292 11292 D AndroidRuntime: Shutting down VM
+82959:11-28 21:00:58.799   522   541 V WindowManager:     info={id=7 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{89f8081 Task{c1bd1ae #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe267b25 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{9d73526 Task{b08b81 #8 type=standard A=10192:net.kravos.jezik}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x51d5905 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7c2e12c token=android.os.Binder@a9b7500})/@0x863f329 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+83009:11-28 21:01:02.907 11324 11324 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+83010:11-28 21:01:02.910 11324 11324 I AndroidRuntime: Using default boot image
+83011:11-28 21:01:02.911 11324 11324 I AndroidRuntime: Leaving lock profiling enabled
+83024:11-28 21:01:02.983 11324 11324 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+83077:11-28 21:01:04.010 11324 11324 D AndroidRuntime: Shutting down VM
+83152:11-28 21:01:06.024 11345 11345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+83153:11-28 21:01:06.026 11345 11345 I AndroidRuntime: Using default boot image
+83154:11-28 21:01:06.026 11345 11345 I AndroidRuntime: Leaving lock profiling enabled
+83167:11-28 21:01:06.098 11345 11345 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+83223:11-28 21:01:07.130 11345 11345 D AndroidRuntime: Shutting down VM
+83312:11-28 21:01:08.051   522   541 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{89f8081 Task{c1bd1ae #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe267b25 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{9d73526 Task{b08b81 #8 type=standard A=10192:net.kravos.jezik}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x51d5905 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7c2e12c token=android.os.Binder@a9b7500})/@0x863f329 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+83370:11-28 21:01:17.140 11392 11392 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+83371:11-28 21:01:17.143 11392 11392 I AndroidRuntime: Using default boot image
+83372:11-28 21:01:17.143 11392 11392 I AndroidRuntime: Leaving lock profiling enabled
+83385:11-28 21:01:17.220 11392 11392 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+83432:11-28 21:01:18.247 11392 11392 D AndroidRuntime: Shutting down VM
+83599:11-28 21:01:28.488 11442 11442 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+83600:11-28 21:01:28.491 11442 11442 I AndroidRuntime: Using default boot image
+83601:11-28 21:01:28.491 11442 11442 I AndroidRuntime: Leaving lock profiling enabled
+83615:11-28 21:01:28.566 11442 11442 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+83665:11-28 21:01:29.587 11442 11442 D AndroidRuntime: Shutting down VM
