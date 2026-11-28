@@ -1,4 +1,6 @@
-# Kravos Jezik
+# Jezik
+
+(ranije „Kravos Jezik“; paket `net.kravos.jezik` i repo su ostali isti zbog ažuriranja)
 
 Lična Android aplikacija za učenje slovenačkog (Duolingo-stil), za govornike srpskog.
 

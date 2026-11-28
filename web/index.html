@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
-<title>Kravos Jezik</title>
+<title>Jezik</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%23131F24'/%3E%3Cpath fill='%231CB0F6' d='M52,40 L76,40 A8,8 0 0,1 84,48 L84,64 A8,8 0 0,1 76,72 L74,72 L74,80 L66,72 L60,72 A8,8 0 0,1 52,64 Z'/%3E%3Cpath fill='%2358CC02' d='M32,26 L64,26 A9,9 0 0,1 73,35 L73,56 A9,9 0 0,1 64,65 L44,65 L34,75 L34,65 L32,65 A9,9 0 0,1 23,56 L23,35 A9,9 0 0,1 32,26 Z'/%3E%3Cpath fill='%23fff' d='M36,33 L42,33 L42,43 L50,33 L58,33 L48,45.5 L58,58 L50,58 L42,48 L42,58 L36,58 Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -252,7 +252,7 @@ textarea.type:focus { border-color: var(--blue); }
 <script>
 'use strict';
 /* =========================================================================
-   Kravos Jezik — web edition. Same courses and recordings as the Android app.
+   Jezik (Kravos Jezik) — web edition. Same courses and recordings as the Android app.
    Progress lives in this browser (localStorage). Published by .github/workflows/web.yml.
    ========================================================================= */
 const TEST = new URLSearchParams(location.search).has('test');
@@ -857,7 +857,7 @@ function render() {
   else if (page === '#/lazni') { body = pageFalse(); act = '#/ponavljanje'; }
   else body = pagePath();
   document.getElementById('app').innerHTML = `<div class="shell">
-    <nav class="rail"><div class="logo">${I.logo}<span>Kravos Jezik</span></div>${NAV.map(([href, l, ic]) => `<a href="${href}" class="${act === href ? 'on' : ''}">${ic}<span class="lbl">${l}</span></a>`).join('')}</nav>
+    <nav class="rail"><div class="logo">${I.logo}<span>Jezik</span></div>${NAV.map(([href, l, ic]) => `<a href="${href}" class="${act === href ? 'on' : ''}">${ic}<span class="lbl">${l}</span></a>`).join('')}</nav>
     <main class="main"><div class="topbar">${langBtn()}<span style="flex:1"></span>${statsHTML()}</div>${body}</main>
     <aside class="aside">${aside()}</aside></div>
     <nav class="bnav">${NAV.slice(0, 4).map(([href, l, ic]) => `<a href="${href}" class="${act === href ? 'on' : ''}">${ic}<span>${l}</span></a>`).join('')}</nav>`;
