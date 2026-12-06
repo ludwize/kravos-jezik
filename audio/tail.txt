@@ -1,35 +1,26 @@
 == sl (sl/sl_SI/artur/medium/sl_SI-artur-medium)
-718 clips, 718 to generate
-  0/718 živjo
-  50/718 On ni tukaj.
-  100/718 Ena, dva, tri, štiri.
-  150/718 Danes nimam časa. Jutri?
-  200/718 dober tek
-  250/718 srajca
-  300/718 Kje je avtobusna postaja?
-  350/718 noč
-  400/718 otroci
-  450/718 soba
-  500/718 Dve najemnini.
-  550/718 Moram iti v trgovino.
-  600/718 mrzlo
-  650/718 Glih sem prišel.
-  700/718 neumen
-sl: 719 files, 3.9M
+718 clips, 0 to generate
+sl: 719 files, 4.0M
 == es (es/es_ES/davefx/medium/es_ES-davefx-medium)
-664 clips, 664 to generate
-  0/664 hola
-  50/664 ¿Sois amigos?
-  100/664 veinte
-  150/664 Hoy no tengo tiempo. ¿Mañana?
-  200/664 mesa
-  250/664 ¿A qué hora abre correos?
-  300/664 retraso
-  350/664 recepción
-  400/664 hijo
-  450/664 Tengo una hermana, pero vive en Belgrado.
-  500/664 No hablo español muy bien.
-  550/664 hace frío
-  600/664 Tu hermana es muy maja.
-  650/664 buscar
+664 clips, 0 to generate
 es: 665 files, 3.5M
+== it (it/it_IT/paola/medium/it_IT-paola-medium)
+/home/runner/work/kravos-jezik/kravos-jezik/tools/gen_audio.py:37: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice
+724 clips, 724 to generate
+  0/724 ciao
+  50/724 Roma è bellissima.
+  100/724 venti
+  150/724 tè
+  200/724 Al banco. Pago qui o alla cassa?
+  250/724 Vorrei una carbonara.
+  300/724 va
+  350/724 luce
+  400/724 Avete un sacchetto?
+  450/724 fratello
+  500/724 Loro hanno una casa.
+  550/724 insieme
+  600/724 Forse pioverà.
+  650/724 ci becchiamo
+  700/724 Secondo la polizia, non ci sono stati feriti.
+it: 725 files, 3.8M
