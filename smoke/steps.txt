@@ -81,7 +81,7 @@ tapped NASTAVI 160 586
 shot path-after
 tapped Slovenački 100 49
 shot lang-sheet
-tapped Španski 123 535
+tapped Španski 123 422
 shot es-path
 tapped Pozdravi 160 325
 shot es-sheet
@@ -163,7 +163,7 @@ tapped DALJE 160 594
 shot es-done
 tapped NASTAVI 160 586
 shot es-path-after
-tapped U kafiću 88 396
+tapped U kafiću 88 394
 shot story-sheet
 tapped IPAK POČNI 160 582
 shot story-1
@@ -249,3 +249,86 @@ shot settings
 shot settings-scroll
 tapped Slovenački 149 178
 shot sl-back
+tapped Slovenački 100 49
+tapped Italijanski 131 535
+shot it-path
+tapped Pozdravi 160 325
+shot it-sheet
+tapped POČNI +15 XP 160 582
+shot it-ex1
+tapped DALJE 160 596
+shot it-ex2
+tapped PROVERI 160 596
+shot it-fb2
+tapped DALJE 160 594
+shot it-ex3
+tapped DALJE 160 596
+shot it-ex4
+tapped PROVERI 160 596
+shot it-fb4
+tapped DALJE 160 594
+shot it-ex5
+tapped DALJE 160 596
+shot it-ex6
+tapped PROVERI 160 596
+shot it-fb6
+tapped DALJE 160 594
+shot it-ex7
+tapped DALJE 160 596
+shot it-ex8
+tapped PROVERI 160 596
+shot it-fb8
+tapped DALJE 160 594
+shot it-ex9
+tapped DALJE 160 596
+shot it-ex10
+tapped PROVERI 160 596
+shot it-fb10
+tapped DALJE 160 594
+shot it-ex11
+tapped DALJE 160 596
+shot it-ex12
+tapped PROVERI 160 596
+shot it-fb12
+tapped DALJE 160 594
+shot it-ex13
+tapped DALJE 160 596
+shot it-ex14
+tapped PROVERI 160 596
+shot it-fb14
+tapped DALJE 160 594
+shot it-ex15
+tapped PROVERI 160 596
+shot it-fb15
+tapped DALJE 160 594
+shot it-ex16
+tapped PROVERI 160 596
+shot it-fb16
+tapped DALJE 160 594
+shot it-ex17
+tapped PROVERI 160 596
+shot it-fb17
+tapped DALJE 160 594
+shot it-ex18
+tapped PROVERI 160 596
+shot it-fb18
+tapped DALJE 160 594
+shot it-ex19
+tapped PROVERI 160 596
+shot it-fb19
+tapped DALJE 160 594
+shot it-ex20
+tapped PROVERI 160 596
+shot it-fb20
+tapped DALJE 160 594
+shot it-ex21
+tapped PROVERI 160 596
+shot it-fb21
+tapped DALJE 160 594
+shot it-ex22
+tapped PROVERI 160 596
+shot it-fb22
+tapped DALJE 160 594
+shot it-done
+tapped NASTAVI 160 586
+shot it-path-after

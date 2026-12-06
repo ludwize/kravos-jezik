@@ -1,4 +1,6 @@
-11-28 20:48:10.368  2717  2717 I KravosJezik: audio clips bundled: 718
-11-28 20:48:12.357  2717  2717 I KravosJezik: tts init status=0 slovenian=false
-11-28 20:52:47.541  2717  2717 I KravosJezik: audio clips bundled: 664
-11-28 20:52:47.608  2717  2717 I KravosJezik: tts init status=0 slovenian=true
+12-06 21:23:55.175  3330  3330 I KravosJezik: audio clips bundled: 718
+12-06 21:23:55.285  3330  3330 I KravosJezik: tts init status=0 slovenian=false
+12-06 21:28:06.795  3330  3330 I KravosJezik: audio clips bundled: 664
+12-06 21:28:06.853  3330  3330 I KravosJezik: tts init status=0 slovenian=true
+12-06 21:37:14.378  3330  3330 I KravosJezik: audio clips bundled: 724
+12-06 21:37:14.424  3330  3330 I KravosJezik: tts init status=0 slovenian=true
