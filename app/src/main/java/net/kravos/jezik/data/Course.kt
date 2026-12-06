@@ -107,7 +107,7 @@ class Course(
         /** Language codes of the bundled courses, in display order. */
         fun available(ctx: Context): List<String> {
             val all = runCatching { ctx.assets.list("courses")?.filter { it.endsWith(".json") }?.map { it.removeSuffix(".json") } }.getOrNull().orEmpty()
-            val order = listOf("sl", "es")
+            val order = listOf("sl", "es", "it")
             return all.sortedBy { order.indexOf(it).let { i -> if (i < 0) 99 else i } }
         }
     }

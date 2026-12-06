@@ -100,6 +100,14 @@ async def walk(b, tag, w, h, scheme):
     await pg.goto(URL + "?test=1#/podesavanja"); await pg.wait_for_timeout(500)
     await pg.screenshot(path=f"{OUT}/{tag}-16-settings.png", full_page=True)
 
+    # Italian
+    await pg.goto(URL + "?test=1#/", wait_until="networkidle"); await pg.wait_for_timeout(500)
+    await pg.locator("[data-act=langs]:visible").first.click(); await pg.wait_for_timeout(300)
+    await pg.locator("[data-act=setlang][data-l=it]").first.click(); await pg.wait_for_timeout(800)
+    await pg.screenshot(path=f"{OUT}/{tag}-165-it-path.png")
+    await pg.goto(URL + "?test=1#/vodic/2"); await pg.wait_for_timeout(500)
+    await pg.screenshot(path=f"{OUT}/{tag}-166-it-guide.png")
+
     # normal mode: answer the first choice question with the first option and look at the feedback
     await pg.goto(URL + "#/", wait_until="networkidle"); await pg.wait_for_timeout(500)
     await pg.locator(".node[data-id]").first.click(); await pg.wait_for_timeout(300)
@@ -117,7 +125,7 @@ async def walk(b, tag, w, h, scheme):
 
 
 async def main():
-    for lang in ("sl", "es"):
+    for lang in ("sl", "es", "it"):
         try:
             c = json.load(urllib.request.urlopen(URL + f"courses/{lang}.json"))
             clips = c.get("audio", {})

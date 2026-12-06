@@ -129,6 +129,14 @@ adb shell input swipe $((W / 2)) $((H / 4)) $((W / 2)) $((H * 3 / 4)) 300; sleep
 # switch back to Slovenian from settings: progress must still be there
 tap_text "Slovenački"; sleep 4; shot sl-back
 
+# Italian: pick it from the top bar and run its first lesson
+tap_text "Slovenački"; sleep 2
+tap_text "Italijanski"; sleep 4; shot it-path
+tap_text "Pozdravi"; sleep 2; shot it-sheet
+tap_text "POČNI +15 XP"; sleep 3
+run_session it 40
+sleep 2; shot it-path-after
+
 PID=$(adb shell pidof $PKG | tr -d '\r')
 echo "pid=$PID" > "$OUT/status.txt"
 adb logcat -d > "$OUT/logcat.txt"

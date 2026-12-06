@@ -1,0 +1,951 @@
+# Jezik — kurs italijanskog za govornike srpskog.
+# Prvo ono što treba za putovanje u Rim (bar, restoran, prevoz, hotel, kupovina), pa svakodnevica, serije i vesti.
+# Format je isti kao u sl.txt.
+
+= UNIT | Prvi koraci | Pozdravi, predstavljanje, essere i pitanja
+guide: Italijanski je za govornike srpskog lak za izgovor: piše se gotovo kako se čita, a samoglasnici su isti kao naši — a, e, i, o, u.
+guide: Izgovor: "c" i "g" ispred e/i su meki: ciao → "čao", gelato → "đelato". Ispred a/o/u su tvrdi: caffè → "kafe". "ch" i "gh" su uvek tvrdi: che → "ke", spaghetti → "spageti". "gn" je "nj" (gnocchi → "njoki"), "gli" je otprilike "lji" (figlio → "filjo"), a "sc" ispred e/i je "š" (uscita → "ušita"). "h" se ne čita.
+guide: Dupli suglasnici se zaista izgovaraju duže: "pala" (lopata) i "palla" (lopta) nisu ista reč.
+guide: "Tu" je neformalno (ti), a "Lei" (sa velikim L) formalno (Vi) — glagol tada ide u 3. licu: "Come sta?" = Kako ste?
+
+## L saluti | Pozdravi
+tip: "Ciao" je i zdravo i ćao, ali samo neformalno. Formalno: "Buongiorno" do popodneva, "Buonasera" posle toga (u Rimu već posle ručka). Na rastanku formalno "Arrivederci".
+w: ciao = zdravo|ćao
+w: buongiorno = dobar dan|dobro jutro
+w: buonasera = dobro veče|dobar dan # od popodneva
+w: buonanotte = laku noć
+w: arrivederci = doviđenja
+w: grazie = hvala
+w: prego = nema na čemu|izvolite # odgovor na "grazie", ali i "izvolite"
+w: per favore = molim # kad nešto tražiš
+w: scusi = izvinite # formalno; neformalno "scusa"
+w: sì = da
+w: no = ne
+s: Ciao, come stai? = Zdravo, kako si?|Ćao, kako si?
+s: Buongiorno, come sta? = Dobar dan, kako ste?|Dobro jutro, kako ste?
+s: Bene, grazie. = Dobro, hvala.
+s: Grazie mille! = Hvala puno!|Hvala lepo!|Mnogo hvala!
+s: Prego. = Nema na čemu.|Izvolite.|Molim.
+s: Scusi, parla inglese? = Izvinite, govorite li engleski?|Izvinite, da li govorite engleski?
+
+## L presentarsi | Predstavljanje
+tip: "Mi chiamo Goran" = Zovem se Goran (doslovno: zovem sebe). Zamenica "io" se obično izostavlja. "Piacere!" = Drago mi je.
+w: io = ja
+w: tu = ti
+w: lui = on
+w: lei = ona|Vi # sa velikim L (Lei) je formalno "Vi"
+w: nome = ime
+w: mi chiamo = zovem se
+w: di dove = odakle
+w: Serbia = Srbija
+w: Italia = Italija
+w: piacere = drago mi je
+w: mia moglie = moja supruga|moja žena
+s: Mi chiamo Goran. = Zovem se Goran.
+s: Come ti chiami? = Kako se zoveš?
+s: Come si chiama? = Kako se zovete?
+s: Di dove sei? = Odakle si?
+s: Sono serbo, di Belgrado. = Ja sam Srbin, iz Beograda.|Srbin sam, iz Beograda.
+s: Questa è mia moglie. = Ovo je moja supruga.|Ovo je moja žena.
+s: Piacere! = Drago mi je!
+
+## L essere | Glagol essere
+tip: essere (biti): sono, sei, è, siamo, siete, sono. Pazi: "sono" je i "ja sam" i "oni su". Odrično se doda "non" ispred glagola: Non sono italiano.
+w: sono = ja sam|oni su
+w: sei = ti si # i broj šest
+w: è = je|on je|ona je
+w: siamo = mi smo
+w: siete = vi ste
+w: qui = ovde
+w: turista = turista
+w: in vacanza = na odmoru
+w: stanco = umoran
+w: italiano = Italijan|italijanski
+s: Non sono italiano. = Nisam Italijan.|Ja nisam Italijan.
+s: Siamo in vacanza. = Na odmoru smo.|Mi smo na odmoru.
+s: Siamo turisti. = Mi smo turisti.|Turisti smo.
+s: Sei stanco? = Da li si umoran?|Jesi li umoran?
+s: Lei è di qui? = Da li ste odavde?|Jeste li odavde?
+s: Roma è bellissima. = Rim je prelep.|Rim je veoma lep.
+g: Io ___ di Belgrado. = Ja sam iz Beograda. :: sono :: sei, è, siamo
+g: Noi ___ in vacanza. = Mi smo na odmoru. :: siamo :: siete, sono, è
+g: Tu ___ stanco? = Da li si umoran? :: sei :: sono, è, siete
+g: Voi ___ italiani? = Da li ste vi Italijani? :: siete :: siamo, sei, sono
+
+## L domande | Pitanja
+tip: Pitanje se često pravi samo intonacijom: "Parli inglese?" = Govoriš li engleski? Upitne reči: cosa (šta), chi (ko), dove (gde), quando (kada), perché (zašto, a i "zato što"), come (kako), quanto (koliko).
+w: cosa = šta # i "che cosa"
+w: chi = ko
+w: dove = gde
+w: quando = kada
+w: perché = zašto|zato što
+w: come = kako
+w: quanto = koliko
+w: parlare = govoriti|pričati
+w: inglese = engleski
+w: capire = razumeti
+s: Cos'è questo? = Šta je ovo?
+s: Chi è? = Ko je to?|Ko je?
+s: Dov'è il bagno? = Gde je toalet?|Gde je kupatilo?
+s: Quando apre? = Kada otvara?
+s: Perché no? = Zašto ne?
+s: Quanto costa? = Koliko košta?
+s: Non capisco. = Ne razumem.
+
+## S arrivo | Dolazak
+l: Giulia: Buongiorno! Lei è il signor Kravos? = Dobar dan! Vi ste gospodin Kravos?
+l: Goran: Sì, sono io. Piacere! = Da, ja sam. Drago mi je!
+l: Giulia: Piacere, sono Giulia. Benvenuti a Roma! = Drago mi je, ja sam Đulija. Dobro došli u Rim!
+l: Goran: Grazie! Questa è mia moglie. = Hvala! Ovo je moja supruga.
+l: Giulia: Di dove siete? = Odakle ste?
+l: Goran: Siamo di Belgrado, in Serbia. = Iz Beograda smo, iz Srbije.
+q: Odakle su Goran i supruga? :: Iz Beograda :: Iz Rima, Iz Milana
+l: Giulia: Siete stanchi? = Da li ste umorni?
+l: Goran: Un po', ma Roma è bellissima! = Malo, ali Rim je prelep!
+q: Kako se Goran oseća? :: Malo umorno :: Veoma bolesno, Uopšte nije umoran
+l: Giulia: Ecco la chiave. La colazione è dalle sette alle dieci. = Evo ključa. Doručak je od sedam do deset.
+l: Goran: Perfetto, grazie mille! = Odlično, hvala puno!
+q: Do kada je doručak? :: Do deset :: Do sedam, Do podne
+
+= UNIT | Brojevi i cene | Brojevi, cene, sat i dani
+guide: Brojevi 11–16 završavaju se na "-dici" (undici, dodici… sedici), a od 17 počinje "dicia-" (diciassette). Desetice: venti, trenta, quaranta, cinquanta… Kod 21 i 28 desetica gubi samoglasnik: ventuno, ventotto.
+guide: Cene: "Quanto costa?" (jedna stvar) i "Quanto costano?" (više stvari). "Euro" se ne menja u množini: due euro.
+guide: "Che ore sono?" = Koliko je sati? "È l'una" (1h), ali "sono le due, le tre…". Italijani često koriste 24-časovni sat: "alle diciotto" = u 18h.
+guide: Dani se pišu malim slovom: lunedì, martedì… Nedelja (dan) je "domenica", a sedmica "settimana".
+
+## L numeri | Brojevi 1–10
+w: uno = jedan
+w: due = dva
+w: tre = tri
+w: quattro = četiri
+w: cinque = pet
+w: sette = sedam
+w: otto = osam
+w: nove = devet
+w: dieci = deset
+s: Due caffè, per favore. = Dva espresa, molim.|Dve kafe, molim.
+s: Sono cinque euro. = To je pet evra.|Pet evra.
+s: Tre biglietti, per favore. = Tri karte, molim.
+s: Sette giorni. = Sedam dana.
+g: Uno, due, ___, quattro. = Jedan, dva, tri, četiri. :: tre :: sei, otto, dieci
+g: Cinque più cinque fa ___. = Pet plus pet je deset. :: dieci :: nove, otto, sette
+
+## L prezzi | Brojevi i cene
+tip: 11–16: undici, dodici, tredici, quattordici, quindici, sedici. Zatim diciassette, diciotto, diciannove, venti. Sto je "cento", hiljada "mille", a dve hiljade "duemila".
+w: undici = jedanaest
+w: dodici = dvanaest
+w: quindici = petnaest
+w: venti = dvadeset
+w: ventuno = dvadeset jedan
+w: trenta = trideset
+w: cinquanta = pedeset
+w: cento = sto
+w: mille = hiljada
+w: costa = košta
+w: caro = skupo|skup # i "drag": caro amico
+w: economico = jeftino|jeftin
+s: Quanto costa questo? = Koliko ovo košta?
+s: Costa quindici euro. = Košta petnaest evra.
+s: È troppo caro. = Preskupo je.|To je preskupo.
+s: Ho cinquant'anni. = Imam pedeset godina.
+s: Venticinque euro. = Dvadeset pet evra.
+g: Numero 21: ___. = Broj 21: dvadeset jedan. :: ventuno :: ventiuno, undici, dodici
+g: Numero 15: ___. = Broj 15: petnaest. :: quindici :: cinquanta, cinque, quattordici
+
+## L ore | Sat i dani
+w: ora = sat|sada # "un'ora" je sat vremena, a "ora" i "sada"
+w: adesso = sada
+w: oggi = danas
+w: domani = sutra
+w: ieri = juče
+w: mattina = jutro
+w: pomeriggio = popodne
+w: sera = veče
+w: lunedì = ponedeljak
+w: sabato = subota
+w: domenica = nedelja # samo dan
+w: settimana = nedelja|sedmica # sedam dana
+s: Che ore sono? = Koliko je sati?
+s: Sono le dieci. = Deset je sati.|Sad je deset sati.
+s: Domani mattina. = Sutra ujutru.
+s: Oggi pomeriggio. = Danas popodne.
+s: A che ora apre? = U koliko sati otvara?|Kada otvara?
+s: La domenica è chiuso. = Nedeljom je zatvoreno.
+g: ___ andiamo a Roma. = Sutra idemo u Rim. :: Domani :: Ieri, Adesso, Stamattina
+g: ___ le tre. = Tri je sata. :: Sono :: È, Siamo, Sei
+
+## S edicola | Na kiosku
+l: Goran: Buongiorno. Quanto costa questa cartina di Roma? = Dobar dan. Koliko košta ova mapa Rima?
+l: Edicolante: Cinque euro. = Pet evra.
+l: Goran: E due bottiglie d'acqua? = A dve flaše vode?
+l: Edicolante: Due euro l'una. = Dva evra jedna.
+q: Koliko košta mapa? :: Pet evra :: Dva evra, Deset evra
+l: Goran: Allora, la cartina e due acque. = Onda, mapu i dve vode.
+l: Edicolante: Sono nove euro. = To je devet evra.
+q: Koliko Goran plaća ukupno? :: Devet evra :: Pet evra, Sedam evra
+l: Goran: Scusi, a che ora chiude? = Izvinite, u koliko sati zatvarate?
+l: Edicolante: Alle otto di sera. La domenica è chiuso. = U osam uveče. Nedeljom je zatvoreno.
+q: Kada kiosk ne radi? :: Nedeljom :: Subotom, Ponedeljkom
+
+= UNIT | Bar i kafa | Kafa, doručak u baru i naručivanje
+guide: Italijanski "bar" je kafić: tu se pije kafa, doručkuje (cornetto) i jede sendvič. "Un caffè" je uvek espreso.
+guide: Kafa "al banco" (za šankom) je jeftinija nego "al tavolo" (za stolom). U mnogim rimskim barovima prvo platiš na kasi (cassa), dobiješ račun (scontrino) i daš ga šankeru.
+guide: Cappuccino je jutarnje piće; posle ručka Italijani piju espreso. Svako će ti ga napraviti, ali sad znaš zašto te gledaju.
+guide: "Vorrei…" = voleo bih — najučtiviji način da naručiš. "Prendo…" = uzimam.
+
+## L caffe | Kafa i piće
+w: caffè = espreso|kafa # "un caffè" je uvek espreso
+w: cappuccino = kapućino
+w: latte = mleko # "caffè latte" je kafa s mlekom
+w: acqua = voda
+w: acqua frizzante = kisela voda|gazirana voda
+w: acqua naturale = negazirana voda|obična voda
+w: tè = čaj
+w: succo = sok
+w: birra = pivo
+w: vino rosso = crno vino
+w: zucchero = šećer
+s: Un caffè, per favore. = Jedan espreso, molim.|Jednu kafu, molim.
+s: Vorrei un cappuccino. = Hteo bih kapućino.|Voleo bih kapućino.
+s: Due caffè al banco. = Dva espresa za šankom.|Dve kafe za šankom.
+s: Un'acqua naturale, per favore. = Jednu negaziranu vodu, molim.|Jednu običnu vodu, molim.
+s: Senza zucchero, grazie. = Bez šećera, hvala.
+s: Un bicchiere di vino rosso. = Čaša crnog vina.|Jedna čaša crnog vina.
+
+## L colazione | Doručak u baru
+w: colazione = doručak
+w: cornetto = kroasan # rimski naziv; na severu "brioche"
+w: panino = sendvič
+w: tramezzino = tost sendvič # trouglasti, od mekog hleba
+w: spremuta = ceđeni sok # spremuta d'arancia
+w: cassa = kasa
+w: scontrino = račun|isečak # papirić sa kase
+w: al banco = za šankom
+w: al tavolo = za stolom
+w: da portare via = za poneti
+w: vorrei = hteo bih|voleo bih
+s: Un cornetto e un cappuccino, per favore. = Jedan kroasan i jedan kapućino, molim.
+s: Pago alla cassa? = Plaćam na kasi?|Da li plaćam na kasi?
+s: Ecco lo scontrino. = Evo računa.|Izvolite račun.
+s: Al banco o al tavolo? = Za šankom ili za stolom?
+s: Un panino da portare via. = Jedan sendvič za poneti.
+s: Vorrei una spremuta d'arancia. = Hteo bih ceđeni sok od pomorandže.|Voleo bih ceđeni sok od pomorandže.
+g: ___ un caffè, per favore. = Hteo bih espreso, molim. :: Vorrei :: Vorresti, Vuole, Volete
+g: Due ___, per favore. = Dva kroasana, molim. :: cornetti :: cornetto, cornette, cornetta
+
+## L ordinare | Naručivanje
+tip: "Prendo…" = uzimam (naručujem). "Per me…" = za mene. "Il conto, per favore" se kaže u restoranu; u baru se obično plaća na kasi.
+w: prendo = uzimam
+w: per me = za mene
+w: anche = i|takođe
+w: un altro = još jedan|drugi
+w: basta = dosta|to je sve
+w: tutto = sve
+w: quanto pago = koliko plaćam
+w: va bene = u redu|važi
+w: ecco = evo|izvolite
+w: subito = odmah
+s: Per me un caffè, e per lei un cappuccino. = Za mene espreso, a za nju kapućino.
+s: Prendo anche un cornetto. = Uzimam i kroasan.|Uzeću i kroasan.
+s: Basta così, grazie. = To je sve, hvala.|Dosta je, hvala.
+s: Quanto pago? = Koliko plaćam?|Koliko je?
+s: Va bene. = U redu.|Važi.
+s: Ancora un caffè, per favore. = Još jedan espreso, molim.|Još jednu kafu, molim.
+
+## S bar | U baru
+l: Barista: Buongiorno! Cosa prendete? = Dobro jutro! Šta ćete?
+l: Goran: Buongiorno. Per me un cappuccino e un cornetto. = Dobro jutro. Za mene kapućino i kroasan.
+l: Barista: Il cornetto vuoto o alla crema? = Kroasan prazan ili sa kremom?
+l: Goran: Alla crema, grazie. E per mia moglie un caffè. = Sa kremom, hvala. A za moju suprugu espreso.
+q: Kakav kroasan Goran uzima? :: Sa kremom :: Prazan, Sa čokoladom
+l: Barista: Al banco o al tavolo? = Za šankom ili za stolom?
+l: Goran: Al banco. Pago qui o alla cassa? = Za šankom. Plaćam ovde ili na kasi?
+l: Barista: Alla cassa, poi mi date lo scontrino. = Na kasi, pa mi date račun.
+q: Gde Goran plaća? :: Na kasi :: Šankeru, Za stolom
+l: Cassiera: Sono quattro euro e cinquanta. = To je četiri evra i pedeset.
+l: Goran: Ecco, grazie. = Izvolite, hvala.
+q: Gde piju kafu? :: Za šankom :: Za stolom, Nose je sa sobom
+
+= UNIT | Restoran | Hrana, rimska jela i trattoria
+guide: Rimski obrok: antipasto (predjelo), primo (pasta), secondo (meso ili riba) i contorno (prilog). Ne moraš sve — sasvim je normalno naručiti samo primo.
+guide: Rimska klasika su četiri paste: cacio e pepe, carbonara, amatriciana i gricia. Na računu ćeš često videti "coperto" — naknadu po osobi za hleb i pribor. Bakšiš nije obavezan.
+guide: Imenice imaju rod: il/lo (muški), la (ženski), i/gli/le (množina). Un/una = jedan, neki.
+guide: "Mi piace" = sviđa mi se, volim: Mi piace la pasta. Za množinu: Mi piacciono i carciofi.
+
+## L cibo | Hrana
+w: pane = hleb
+w: pasta = testenina # lažni prijatelj — u poslastičarnici "una pasta" je kolač
+w: carne = meso
+w: pesce = riba
+w: pollo = piletina|pile
+w: verdure = povrće
+w: insalata = salata
+w: formaggio = sir
+w: uovo = jaje
+w: carciofi = artičoke # rimski specijalitet
+w: frutta = voće
+w: dolce = dezert|slatko
+s: Non mangio carne. = Ne jedem meso.
+s: Mi piace il pesce. = Volim ribu.|Sviđa mi se riba.
+s: Mi piacciono i carciofi. = Volim artičoke.|Sviđaju mi se artičoke.
+s: Avete piatti vegetariani? = Imate li vegetarijanska jela?
+s: Pane e formaggio, per favore. = Hleb i sir, molim.
+g: Mi ___ la pasta. = Volim testeninu. :: piace :: piacciono, piaci, piaccio
+g: Mi ___ i dolci. = Volim slatkiše. :: piacciono :: piace, piaci, piacete
+
+## L ristorante | U restoranu
+w: cameriere = konobar
+w: menù = jelovnik
+w: il conto = račun
+w: coperto = naknada za hleb i pribor # po osobi, piše na računu
+w: pranzo = ručak
+w: cena = večera # lažni prijatelj — cena je "prezzo"
+w: tavolo = sto
+w: sedia = stolica
+w: prenotazione = rezervacija
+w: buon appetito = prijatno
+w: carta = kartica|papir # "pago con carta" = plaćam karticom
+s: Un tavolo per due, per favore. = Sto za dvoje, molim.
+s: Abbiamo una prenotazione. = Imamo rezervaciju.
+s: Il conto, per favore. = Račun, molim.
+s: Posso pagare con carta? = Mogu li da platim karticom?|Da li mogu da platim karticom?
+s: Buon appetito! = Prijatno!
+s: Cosa ci consiglia? = Šta nam preporučujete?|Šta preporučujete?
+g: Posso ___ con carta? = Mogu li da platim karticom? :: pagare :: pago, paghi, paga
+
+## L piatti | Rimska jela
+tip: Carbonara se pravi od guanciale (svinjski obraz), jaja i pecorina — bez pavlake! Cacio e pepe je samo sir i biber, a amatriciana ima i paradajz.
+w: guanciale = svinjski obraz # ide u carbonaru i amatricianu
+w: pecorino = ovčiji sir
+w: pepe = biber
+w: pomodoro = paradajz
+w: piccante = ljuto
+w: fritto = prženo
+w: alla griglia = na roštilju
+w: senza = bez
+w: allergico = alergičan
+w: buonissimo = odlično|preukusno
+s: Vorrei una carbonara. = Hteo bih karbonaru.|Voleo bih karbonaru.
+s: È piccante? = Da li je ljuto?|Je li ljuto?
+s: Senza pomodoro, per favore. = Bez paradajza, molim.
+s: Sono allergico alle noci. = Alergičan sam na orahe.|Alergičan sam na orašaste plodove.
+s: Era buonissimo! = Bilo je odlično!|Bilo je preukusno!
+s: Il pesce alla griglia, per favore. = Ribu na roštilju, molim.
+
+## S trattoria | U trattoriji
+l: Cameriere: Buonasera! Avete prenotato? = Dobro veče! Da li ste rezervisali?
+l: Goran: Sì, a nome Kravos, per tre persone. = Da, na ime Kravos, za tri osobe.
+l: Cameriere: Prego, accomodatevi. Ecco il menù. = Izvolite, sedite. Evo jelovnika.
+l: Goran: Cosa ci consiglia? = Šta nam preporučujete?
+l: Cameriere: Oggi abbiamo i carciofi alla romana e una cacio e pepe buonissima. = Danas imamo artičoke na rimski način i odličnu cacio e pepe.
+q: Šta konobar preporučuje? :: Artičoke i cacio e pepe :: Picu i pivo, Ribu i salatu
+l: Goran: Allora, una cacio e pepe e una carbonara. = Onda, jednu cacio e pepe i jednu karbonaru.
+l: Cameriere: E da bere? = A za piće?
+l: Goran: Una bottiglia d'acqua frizzante e mezzo litro di vino rosso. = Flašu kisele vode i pola litre crnog vina.
+q: Šta piju? :: Kiselu vodu i crno vino :: Pivo i sok, Belo vino
+l: Goran: Il conto, per favore. Possiamo pagare con carta? = Račun, molim. Možemo li da platimo karticom?
+l: Cameriere: Certo. Il coperto è due euro a persona. = Naravno. Coperto je dva evra po osobi.
+q: Koliko je coperto? :: Dva evra po osobi :: Besplatan je, Deset evra ukupno
+
+= UNIT | Grad i prevoz | Pravci, voz, metro i glagol andare
+guide: Pravci: a sinistra (levo), a destra (desno), dritto (pravo). "Lontano" je daleko, "vicino" blizu.
+guide: Sa aerodroma Fiumicino do stanice Termini vozi Leonardo Express, za oko pola sata. Papirnu kartu za regionalni voz pre ulaska na peron poništi na aparatu ("convalidare").
+guide: Metro i autobusi u Rimu primaju beskontaktnu bankovnu karticu na ulazu, pa kartu ne moraš da kupuješ unapred.
+guide: Glagol andare (ići) je nepravilan: vado, vai, va, andiamo, andate, vanno. "Andiamo!" = Idemo!
+
+## L direzioni | Gde je…?
+w: a sinistra = levo
+w: a destra = desno
+w: dritto = pravo
+w: vicino = blizu
+w: lontano = daleko
+w: via = ulica
+w: piazza = trg
+w: centro = centar
+w: lì = tamo
+w: angolo = ugao
+s: Scusi, dov'è la stazione? = Izvinite, gde je stanica?
+s: Vada dritto e poi a sinistra. = Idite pravo, pa onda levo.|Idite pravo i onda levo.
+s: È lontano? = Da li je daleko?|Je li daleko?
+s: No, è vicino, cinque minuti a piedi. = Ne, blizu je, pet minuta peške.
+s: L'hotel è a destra. = Hotel je desno.|Hotel je sa desne strane.
+s: Non lo so, non sono di qui. = Ne znam, nisam odavde.
+
+## L trasporti | Prevoz
+w: treno = voz
+w: stazione = stanica # železnička
+w: aeroporto = aerodrom
+w: metro = metro
+w: autobus = autobus
+w: taxi = taksi
+w: biglietto = karta # za prevoz, bioskop, utakmicu
+w: binario = peron|kolosek
+w: fermata = stajalište|stanica # autobuska
+w: ritardo = kašnjenje
+w: convalidare = poništiti|overiti # kartu
+s: Un biglietto per Termini, per favore. = Jednu kartu za Termini, molim.
+s: Da quale binario parte il treno? = Sa kog perona polazi voz?
+s: Il treno è in ritardo. = Voz kasni.
+s: Dov'è la fermata dell'autobus? = Gde je autobuska stanica?|Gde je stanica autobusa?
+s: Prendiamo un taxi. = Uzimamo taksi.|Uzećemo taksi.
+s: Devo convalidare il biglietto? = Da li moram da poništim kartu?
+
+## L andare | Glagol andare
+tip: andare: vado, vai, va, andiamo, andate, vanno. Za grad ide "a" (Vado a Roma), za zemlju i prevoz "in" (Vado in Italia, vado in treno). "Venire" = doći: vengo, vieni, viene…
+w: vado = idem
+w: vai = ideš
+w: va = ide
+w: andiamo = idemo # i "ajde!"
+w: vanno = idu
+w: venire = doći
+w: vengo = dolazim
+w: a piedi = peške
+w: in treno = vozom
+w: a casa = kući|kod kuće
+s: Vado a Roma. = Idem u Rim.
+s: Dove andiamo stasera? = Gde idemo večeras?|Kuda idemo večeras?
+s: Andiamo a piedi. = Idemo peške.
+s: Vengo domani. = Dolazim sutra.|Doći ću sutra.
+s: Andiamo! = Idemo!|Ajde!
+s: Vanno in treno. = Idu vozom.
+g: Noi ___ al ristorante. = Mi idemo u restoran. :: andiamo :: andate, vanno, vado
+g: Loro ___ a Roma. = Oni idu u Rim. :: vanno :: va, andiamo, vai
+g: Vado ___ Italia. = Idem u Italiju. :: in :: a, al, di
+
+## S fiumicino | Od aerodroma do Termini
+l: Goran: Scusi, dove si compra il biglietto per il Leonardo Express? = Izvinite, gde se kupuje karta za Leonardo Express?
+l: Impiegata: Alla biglietteria o alle macchinette lì a destra. = Na blagajni ili na automatima tamo desno.
+l: Goran: Quanto ci mette fino a Termini? = Koliko mu treba do Termini?
+l: Impiegata: Circa mezz'ora. Parte spesso. = Oko pola sata. Polazi često.
+q: Koliko traje vožnja do Termini? :: Oko pola sata :: Sat i po, Deset minuta
+l: Goran: Due biglietti, per favore. = Dve karte, molim.
+l: Impiegata: Ecco. Per il binario guardi il tabellone. = Izvolite. Za peron pogledajte tablu.
+q: Gde Goran vidi sa kog perona polazi voz? :: Na tabli :: Pita konduktera, Na karti
+l: Goran: Grazie! E da Termini all'hotel? = Hvala! A od Termini do hotela?
+l: Impiegata: Se è vicino, a piedi. Altrimenti c'è la metro. = Ako je blizu, peške. Inače ima metro.
+q: Kako se ide od Termini do hotela ako je blizu? :: Peške :: Taksijem, Autobusom
+
+= UNIT | Hotel i hitni slučajevi | Prijava, problemi u sobi, apoteka i 112
+guide: U hotelu: "Ho una prenotazione" = imam rezervaciju. "La colazione è inclusa?" = Da li je doručak uključen? U Rimu se plaća i boravišna taksa (tassa di soggiorno) po osobi i noći, obično u samom hotelu.
+guide: Lažni prijatelj: "camera" je soba (fotoaparat je "macchina fotografica"). Na slavini "C" je "caldo" — TOPLA voda, a hladna je "F" (freddo)!
+guide: Hitni broj je 112. Apoteka je "farmacia" — traži zeleni krst. "Aiuto!" = Upomoć!
+
+## L albergo | U hotelu
+w: albergo = hotel
+w: camera = soba # lažni prijatelj — nije kamera
+w: camera doppia = dvokrevetna soba
+w: camera tripla = trokrevetna soba
+w: chiave = ključ
+w: notte = noć
+w: incluso = uključen
+w: asciugamano = peškir
+w: ascensore = lift
+w: aria condizionata = klima
+w: tassa di soggiorno = boravišna taksa
+s: Ho una prenotazione a nome Kravos. = Imam rezervaciju na ime Kravos.
+s: La colazione è inclusa? = Da li je doručak uključen?|Je li doručak uključen?
+s: Per quante notti? = Za koliko noći?
+s: Per quattro notti. = Za četiri noći.
+s: L'aria condizionata non funziona. = Klima ne radi.
+s: Possiamo lasciare le valigie? = Možemo li da ostavimo kofere?|Da li možemo da ostavimo kofere?
+g: La colazione è ___. = Doručak je uključen. :: inclusa :: incluso, inclusi, includere
+
+## L problemi | Kad nešto ne radi
+w: caldo = toplo|vruće # lažni prijatelj — "C" na slavini je topla voda!
+w: freddo = hladno
+w: rotto = pokvaren|slomljen
+w: non funziona = ne radi
+w: riscaldamento = grejanje
+w: doccia = tuš
+w: bagno = kupatilo|toalet
+w: luce = svetlo
+w: rumore = buka
+w: cambiare = promeniti
+s: Non c'è acqua calda. = Nema tople vode.
+s: Il riscaldamento non funziona. = Grejanje ne radi.
+s: La doccia è rotta. = Tuš je pokvaren.
+s: Fa freddo in camera. = Hladno je u sobi.
+s: C'è troppo rumore. = Previše je buke.|Prevelika je buka.
+s: Possiamo cambiare camera? = Možemo li da promenimo sobu?
+
+## L emergenze | Hitni slučajevi
+tip: "Aiuto!" = Upomoć! "Chiami un'ambulanza!" = Zovite hitnu pomoć! Hitni broj je 112. "Mi fa male…" = Boli me… (Mi fa male la testa = boli me glava).
+w: aiuto = upomoć|pomoć
+w: ambulanza = hitna pomoć|kola hitne pomoći
+w: ospedale = bolnica
+w: farmacia = apoteka
+w: medicina = lek
+w: mi fa male = boli me
+w: testa = glava
+w: stomaco = stomak
+w: portafoglio = novčanik
+w: rubato = ukraden
+w: polizia = policija
+s: Chiami un'ambulanza! = Zovite hitnu pomoć!
+s: Mi fa male la testa. = Boli me glava.
+s: Dov'è una farmacia? = Gde je apoteka?
+s: Mi hanno rubato il portafoglio. = Ukrali su mi novčanik.
+s: Ho perso il passaporto. = Izgubio sam pasoš.
+s: Dov'è l'ospedale più vicino? = Gde je najbliža bolnica?
+g: Mi fa male lo ___. = Boli me stomak. :: stomaco :: testa, stomaci, stomachi
+
+## S albergo | Prijava u hotel
+l: Receptionist: Buonasera, benvenuti! = Dobro veče, dobro došli!
+l: Goran: Buonasera. Ho una prenotazione a nome Kravos, una camera tripla. = Dobro veče. Imam rezervaciju na ime Kravos, trokrevetnu sobu.
+l: Receptionist: Sì, eccola. Per quattro notti, giusto? = Da, evo je. Za četiri noći, tačno?
+l: Goran: Giusto. La colazione è inclusa? = Tačno. Da li je doručak uključen?
+l: Receptionist: Sì, dalle sette alle dieci e mezza. = Da, od sedam do pola jedanaest.
+q: Do kada traje doručak? :: Do pola jedanaest :: Do devet, Do podne
+l: Receptionist: La tassa di soggiorno si paga qui, in contanti o con carta. = Boravišna taksa se plaća ovde, gotovinom ili karticom.
+q: Gde se plaća boravišna taksa? :: U hotelu, na recepciji :: Na aerodromu, Ne plaća se
+l: Goran: Va bene. E in camera l'acqua calda è il rubinetto con la C? = U redu. A u sobi je topla voda slavina sa C?
+l: Receptionist: Esatto, C come caldo! = Tačno, C kao caldo!
+q: Šta znači "C" na slavini u Italiji? :: Topla voda :: Hladna voda, Zatvoreno
+l: Receptionist: Camera trecentododici, terzo piano. L'ascensore è a sinistra. = Soba tristo dvanaest, treći sprat. Lift je levo.
+l: Goran: Grazie mille! = Hvala puno!
+
+= UNIT | Kupovina | Radnje, odeća, pijaca i rasprodaje
+guide: "Quanto costa?" / "Quanto costano?" Prodavnica je "negozio", a pijaca "mercato" (u Rimu npr. Campo de' Fiori i Testaccio).
+guide: Januar je u Italiji sezona zimskih rasprodaja ("saldi") — dobro vreme za kupovinu u lokalnim radnjama.
+guide: "Posso provare?" = Mogu li da probam? Kabina je "camerino". Ako samo gledaš: "Sto solo guardando, grazie."
+guide: Mnoge manje radnje rade sa pauzom oko ručka, a neke su zatvorene ponedeljkom ujutru.
+guide: Lažni prijatelji: "libreria" je knjižara (biblioteka je "biblioteca"), a "firma" je potpis.
+
+## L negozi | Radnje
+w: negozio = prodavnica|radnja
+w: mercato = pijaca
+w: panetteria = pekara
+w: libreria = knjižara # lažni prijatelj — biblioteka je "biblioteca"
+w: pelletteria = radnja kožne galanterije
+w: aperto = otvoreno
+w: chiuso = zatvoreno
+w: comprare = kupiti|kupovati
+w: regalo = poklon
+w: sacchetto = kesa
+w: sconto = popust
+w: saldi = rasprodaja # u januaru!
+s: Sto solo guardando, grazie. = Samo gledam, hvala.
+s: È un regalo. = To je poklon.
+s: Avete un sacchetto? = Imate li kesu?
+s: C'è uno sconto? = Ima li popusta?|Da li ima popusta?
+s: Il negozio è chiuso. = Prodavnica je zatvorena.
+s: Cerco un regalo per mia moglie. = Tražim poklon za suprugu.|Tražim poklon za ženu.
+
+## L vestiti | Odeća
+w: vestiti = odeća
+w: pantaloni = pantalone
+w: camicia = košulja
+w: maglione = džemper
+w: scarpe = cipele
+w: cappotto = kaput
+w: borsa = torba|tašna
+w: taglia = veličina # za odeću; za cipele "numero"
+w: piccolo = mali
+w: grande = veliki
+w: provare = probati
+w: camerino = kabina|svlačionica
+s: Posso provare? = Mogu li da probam?
+s: Avete una taglia più grande? = Imate li veću veličinu?
+s: Le scarpe sono troppo piccole. = Cipele su premale.
+s: Dov'è il camerino? = Gde je kabina?|Gde je svlačionica?
+s: Questa borsa è di pelle? = Da li je ova torba od kože?|Je li ova tašna od kože?
+g: I pantaloni ___ troppo lunghi. = Pantalone su predugačke. :: sono :: è, siamo, sei
+
+## L mercato | Na pijaci
+w: arance = pomorandže
+w: pomodori = paradajz # množina
+w: un chilo = kilogram
+w: mezzo chilo = pola kilograma
+w: un etto = sto grama # tipično za salamu i sir
+w: assaggiare = probati|kušati # hranu
+w: fresco = svež
+w: maturo = zreo
+w: olio = ulje
+w: altro = još nešto|drugo # "Altro?" = Još nešto?
+w: è tutto = to je sve
+s: Due etti di pecorino, per favore. = Dvesta grama pecorina, molim.
+s: Posso assaggiare? = Mogu li da probam?|Mogu li da kušam?
+s: Mezzo chilo di pomodori. = Pola kilograma paradajza.
+s: Altro? = Još nešto?
+s: No, è tutto, grazie. = Ne, to je sve, hvala.
+s: Quest'olio è molto buono. = Ovo ulje je veoma dobro.
+
+## S mercato | Na pijaci
+l: Venditrice: Buongiorno! Cosa le do? = Dobar dan! Šta da vam dam?
+l: Goran: Buongiorno. Quanto costano le arance? = Dobar dan. Koliko koštaju pomorandže?
+l: Venditrice: Due euro al chilo. Sono siciliane, dolcissime! = Dva evra kilogram. Sa Sicilije su, preslatke!
+l: Goran: Un chilo, per favore. E posso assaggiare il pecorino? = Kilogram, molim. I mogu li da probam pecorino?
+l: Venditrice: Certo, prego. = Naravno, izvolite.
+q: Odakle su pomorandže? :: Sa Sicilije :: Iz Španije, Iz Rima
+l: Goran: Buonissimo! Due etti, per favore. = Odličan! Dvesta grama, molim.
+l: Venditrice: Altro? = Još nešto?
+l: Goran: No, è tutto. Quanto pago? = Ne, to je sve. Koliko plaćam?
+l: Venditrice: Sono otto euro. = To je osam evra.
+q: Koliko sira Goran kupuje? :: Dvesta grama :: Kilogram, Sto grama
+q: Koliko Goran plaća? :: Osam evra :: Dva evra, Deset evra
+
+= UNIT | Porodica i ljudi | Porodica, ljudi i glagol avere
+guide: "Avere" (imati): ho, hai, ha, abbiamo, avete, hanno — "h" se ne čita. Godine se "imaju": Ho cinquant'anni.
+guide: Mnogi izrazi idu sa "avere": ho fame (gladan sam), ho sete (žedan sam), ho freddo (hladno mi je).
+guide: Lažni prijatelj: "parenti" su rođaci, a roditelji su "genitori".
+guide: Prisvojne reči idu sa članom: il mio amico (moj prijatelj), la mia casa. Za bliske rođake u jednini bez člana: mia moglie, mio fratello.
+
+## L famiglia | Porodica
+w: famiglia = porodica
+w: madre = majka
+w: padre = otac
+w: fratello = brat
+w: sorella = sestra
+w: figlio = sin
+w: figlia = ćerka
+w: moglie = supruga|žena
+w: marito = muž
+w: bambino = dete
+w: genitori = roditelji
+w: parenti = rođaci # lažni prijatelj — roditelji su "genitori"
+w: figli = deca # i sinovi
+s: Hanno due figli. = Imaju dvoje dece.|Imaju dva sina.
+s: Mia sorella vive in Canada. = Moja sestra živi u Kanadi.
+s: I miei genitori vivono a Belgrado. = Moji roditelji žive u Beogradu.
+s: Hai fratelli? = Imaš li braće?|Imaš li braću ili sestre?|Da li imaš braću i sestre?
+s: Abbiamo molti parenti. = Imamo mnogo rođaka.
+g: ___ moglie è serba. = Moja supruga je Srpkinja. :: Mia :: Mio, Miei, Mie
+
+## L gente | Ljudi
+w: persona = osoba
+w: gente = ljudi # gramatički jednina: la gente è…
+w: uomo = muškarac|čovek
+w: donna = žena
+w: ragazzo = momak|dečko
+w: ragazza = devojka
+w: amico = prijatelj
+w: vicino di casa = komšija|sused
+w: collega = kolega
+w: simpatico = simpatičan
+w: molto = veoma|jako|mnogo
+w: gentile = ljubazan
+s: È il mio amico. = To je moj prijatelj.|On je moj prijatelj.
+s: Il mio vicino di casa è molto gentile. = Moj komšija je veoma ljubazan.|Moj komšija je jako ljubazan.
+s: Lei è una mia collega. = Ona je moja koleginica.
+s: Quante persone? = Koliko osoba?|Koliko ljudi?
+s: La gente a Roma è simpatica. = Ljudi u Rimu su simpatični.
+
+## L avere | Glagol avere
+tip: avere: ho, hai, ha, abbiamo, avete, hanno. "Quanti anni hai?" = Koliko imaš godina?
+w: ho = imam
+w: hai = imaš
+w: ha = ima
+w: abbiamo = imamo
+w: hanno = imaju
+w: ho fame = gladan sam
+w: ho sete = žedan sam
+w: ho freddo = hladno mi je
+w: anni = godine|godina
+w: giovane = mlad
+w: vecchio = star
+s: Quanti anni hai? = Koliko imaš godina?
+s: Ha ottant'anni. = Ima osamdeset godina.
+s: Ho fame, andiamo a mangiare! = Gladan sam, idemo da jedemo!
+s: Abbiamo sete. = Žedni smo.
+s: Non ho tempo. = Nemam vremena.
+s: Hanno una casa al mare. = Imaju kuću na moru.
+g: Loro ___ una casa. = Oni imaju kuću. :: hanno :: abbiamo, ha, avete
+g: Io non ___ la macchina. = Ja nemam auto. :: ho :: hai, ha, abbiamo
+
+## S vicino | Novi komšija
+l: Vicino: Buongiorno! Lei è il nuovo vicino? = Dobar dan! Vi ste novi komšija?
+l: Goran: Sì, sono arrivato una settimana fa. = Da, stigao sam pre nedelju dana.
+l: Vicino: Benvenuto! Sono Marco, abito al secondo piano. = Dobro došli! Ja sam Marko, stanujem na drugom spratu.
+l: Goran: Piacere, io sono Goran. = Drago mi je, ja sam Goran.
+q: Gde stanuje Marko? :: Na drugom spratu :: U Beogradu, U prizemlju
+l: Marco: Ha famiglia? = Imate li porodicu?
+l: Goran: Ho una sorella, ma vive a Belgrado. = Imam sestru, ali živi u Beogradu.
+l: Marco: Mia moglie Anna fa un tiramisù buonissimo. Venga a cena! = Moja žena Ana pravi odličan tiramisu. Dođite na večeru!
+l: Goran: Con piacere! Grazie mille. = Sa zadovoljstvom! Hvala puno.
+q: Na šta Marko poziva Gorana? :: Na večeru :: Na kafu, Na pivo
+q: Kada je Goran stigao? :: Pre nedelju dana :: Juče, Pre godinu dana
+
+= UNIT | Svakodnevica | Dan, posao, razumevanje i sviđanje
+guide: Sadašnje vreme ima tri obrasca: -are (parlo, parli, parla…), -ere (prendo, prendi, prende…) i -ire (dormo, dormi, dorme…).
+guide: Povratni glagoli imaju zamenicu ispred — kao naše "se": mi alzo (ustajem), ti alzi, si alza.
+guide: Najkorisnije rečenice: "Non capisco" (ne razumem), "Più piano, per favore" (sporije, molim) i "Può ripetere?" (možete li da ponovite?).
+guide: Lažni prijatelj: "firma" je potpis, a firma je "azienda". "Pensione" je penzija, ali i mali porodični hotel.
+
+## L giornata | Moj dan
+w: mi alzo = ustajem
+w: faccio colazione = doručkujem
+w: lavorare = raditi
+w: tornare = vratiti se
+w: dormire = spavati
+w: sempre = uvek
+w: mai = nikad
+w: a volte = ponekad
+w: presto = rano|uskoro
+w: tardi = kasno
+s: Mi alzo alle sette. = Ustajem u sedam.|Dižem se u sedam.
+s: Faccio colazione al bar. = Doručkujem u baru.
+s: Torno a casa alle sei. = Vraćam se kući u šest.
+s: Non vado mai a letto presto. = Nikad ne ležem rano.
+s: A volte lavoro il sabato. = Ponekad radim subotom.
+g: Io ___ alzo presto. = Ja ustajem rano. :: mi :: si, ti, ci
+g: Lei ___ alza tardi. = Ona ustaje kasno. :: si :: mi, ti, vi
+
+## L lavoro | Posao
+w: lavoro = posao
+w: azienda = firma|preduzeće
+w: firma = potpis # lažni prijatelj — firma je "azienda"
+w: ufficio = kancelarija
+w: riunione = sastanak
+w: stipendio = plata
+w: ferie = godišnji odmor
+w: pensione = penzija|pansion # i mali porodični hotel
+w: capo = šef
+s: Dove lavori? = Gde radiš?
+s: Lavoro in una grande azienda. = Radim u velikoj firmi.
+s: Ho una riunione alle nove. = Imam sastanak u devet.
+s: Domani sono in ferie. = Sutra sam na godišnjem odmoru.|Sutra sam na odmoru.
+s: Una firma qui, per favore. = Potpis ovde, molim.|Potpišite ovde, molim.
+
+## L capire | Razgovor i sviđanje
+w: non capisco = ne razumem
+w: sapere = znati # znati činjenicu: so, sai, sa
+w: non lo so = ne znam
+w: piano = polako|sprat # "più piano" = sporije, "terzo piano" = treći sprat
+w: ripetere = ponoviti
+w: parola = reč
+w: significa = znači
+w: mi piace = sviđa mi se|volim
+w: un po' = malo
+w: insieme = zajedno
+s: Più piano, per favore. = Sporije, molim.|Polakše, molim.
+s: Può ripetere, per favore? = Možete li da ponovite, molim?|Možete li ponoviti, molim vas?
+s: Parlo un po' d'italiano. = Govorim malo italijanski.|Malo govorim italijanski.
+s: Cosa significa questa parola? = Šta znači ova reč?
+s: Mi piace molto Roma. = Mnogo mi se sviđa Rim.|Jako volim Rim.|Rim mi se mnogo sviđa.
+s: Non lo so. = Ne znam.
+g: Non ___ italiano. = Ne govorim italijanski. :: parlo :: parli, parla, parlano
+g: Mi ___ i musei. = Sviđaju mi se muzeji. :: piacciono :: piace, piaci, piaccio
+
+## S farmacia | U apoteci
+l: Farmacista: Buongiorno, mi dica. = Dobar dan, recite.
+l: Goran: Buongiorno. Mia moglie ha mal di gola e un po' di febbre. = Dobar dan. Moja supruga ima bol u grlu i malo temperature.
+l: Farmacista: Da quando? = Od kada?
+l: Goran: Da ieri sera. = Od sinoć.
+q: Šta muči Goranovu suprugu? :: Bol u grlu i temperatura :: Glavobolja, Bol u stomaku
+l: Farmacista: Ecco, queste pastiglie per la gola e il paracetamolo per la febbre. = Evo, ove pastile za grlo i paracetamol za temperaturu.
+l: Goran: Scusi, non capisco. Può ripetere più piano? = Izvinite, ne razumem. Možete li da ponovite sporije?
+l: Farmacista: Certo. Pastiglie per la gola. Paracetamolo per la febbre. = Naravno. Pastile za grlo. Paracetamol za temperaturu.
+l: Goran: Ah, ho capito. Quanto pago? = Aha, razumeo sam. Koliko plaćam?
+l: Farmacista: Undici euro. = Jedanaest evra.
+q: Od kada ima simptome? :: Od sinoć :: Od jutros, Nedelju dana
+q: Šta Goran kaže kad ne razume? :: Può ripetere più piano? :: Buon appetito!, Grazie mille!
+
+= UNIT | Juče i sutra | Prošlo i buduće vreme, vremenska prognoza
+guide: Prošlo vreme (passato prossimo) se gradi kao kod nas: pomoćni glagol + particip. Sa "avere": ho mangiato (jeo sam), ho visto (video sam). Sa glagolima kretanja ide "essere": sono andato (išao sam), siamo arrivati (stigli smo).
+guide: Kad ide "essere", particip se slaže u rodu i broju: lui è andato, lei è andata, siamo andati.
+guide: Buduće vreme: sarò (biću), andremo (ići ćemo), farai (radićeš). U govoru se često koristi i sadašnje: Domani vado a Roma.
+guide: "Che tempo fa?" = Kakvo je vreme? "Fa caldo / fa freddo" = toplo je / hladno je. "Piove" = pada kiša.
+
+## L passato | Prošlo vreme
+w: ho mangiato = jeo sam
+w: ho visto = video sam|gledao sam
+w: ho comprato = kupio sam
+w: sono andato = išao sam|otišao sam
+w: siamo arrivati = stigli smo
+w: è stato = bio je|bilo je
+w: ha detto = rekao je
+w: ieri sera = sinoć
+w: l'anno scorso = prošle godine
+w: ancora = još # "non ancora" = još ne
+s: Ieri sono andato a Trastevere. = Juče sam išao u Trastevere.|Juče sam bio u Trastevereu.
+s: Cosa hai detto? = Šta si rekao?
+s: Ho visto il film. = Gledao sam film.|Video sam film.
+s: Due anni fa siamo stati a Napoli. = Pre dve godine smo bili u Napulju.
+s: Non è ancora arrivato. = Još nije stigao.
+s: Ieri sera abbiamo mangiato benissimo. = Sinoć smo odlično jeli.
+g: Ieri ___ mangiato la pizza. = Juče sam jeo picu. :: ho :: sono, ha, hai
+g: Ieri ___ andato a Roma. = Juče sam otišao u Rim. :: sono :: ho, è, sei
+
+## L futuro | Buduće vreme
+w: sarà = biće
+w: andremo = ići ćemo
+w: faremo = radićemo|uradićemo
+w: vedrai = videćeš
+w: tornerò = vratiću se
+w: dopo = posle|kasnije
+w: più tardi = kasnije
+w: l'anno prossimo = sledeće godine
+w: la prossima volta = sledeći put
+w: forse = možda
+s: Domani sarò a casa. = Sutra ću biti kod kuće.
+s: Andremo a Roma a gennaio. = Ići ćemo u Rim u januaru.
+s: Cosa farai domani? = Šta ćeš raditi sutra?|Šta ćeš sutra da radiš?
+s: Tornerò la prossima volta. = Vratiću se sledeći put.
+s: Forse pioverà. = Možda će padati kiša.
+g: Domani ___ a casa. = Sutra ću biti kod kuće. :: sarò :: sarà, sono, ero
+g: L'anno prossimo ___ in Italia. = Sledeće godine ćemo ići u Italiju. :: andremo :: andiamo, andrò, andranno
+
+## L meteo | Vremenska prognoza
+w: sole = sunce
+w: pioggia = kiša
+w: piove = pada kiša
+w: neve = sneg
+w: vento = vetar
+w: nuvoloso = oblačno
+w: fa caldo = toplo je|vruće je
+w: fa freddo = hladno je
+w: gradi = stepeni
+w: ombrello = kišobran
+w: fuori = napolju
+s: Che tempo fa? = Kakvo je vreme?
+s: Oggi c'è il sole e fa caldo. = Danas je sunčano i toplo.|Danas je sunce i toplo je.
+s: Domani pioverà. = Sutra će padati kiša.
+s: Fuori fa freddo. = Napolju je hladno.
+s: Prendi l'ombrello! = Ponesi kišobran!
+s: Dieci gradi. = Deset stepeni.
+
+## S weekend | Vikend
+l: Chiara: Cosa hai fatto nel fine settimana? = Šta si radio za vikend?
+l: Goran: Sabato sono andato a Trastevere. = U subotu sam išao u Trastevere.
+l: Chiara: Che bello! Che tempo ha fatto? = Baš lepo! Kakvo je bilo vreme?
+l: Goran: La mattina era nuvoloso, ma il pomeriggio c'era il sole. = Ujutru je bilo oblačno, ali popodne je bilo sunca.
+q: Gde je Goran bio u subotu? :: U Trastevereu :: U Milanu, Kod kuće
+l: Goran: E ho mangiato il supplì più buono della mia vita! = I jeo sam najbolji supli u životu!
+l: Chiara: E il prossimo fine settimana cosa farai? = A šta ćeš raditi sledećeg vikenda?
+l: Goran: Non lo so ancora. Forse andrò a Ostia. = Još ne znam. Možda ću ići u Ostiju.
+l: Chiara: Se farà bel tempo, vengo con te! = Ako bude lepo vreme, idem s tobom!
+q: Kakvo je bilo vreme popodne? :: Sunčano :: Kišovito, Oblačno
+q: Šta Goran planira sledećeg vikenda? :: Možda Ostiju :: Opet Trastevere, Ostaje kod kuće
+
+= UNIT | Serije i filmovi | Razgovorni italijanski i scene iz serija
+guide: U italijanskim serijama i na ulici stalno ćeš čuti: "dai" (ajde), "boh" (pojma nemam, uz slegnuta ramena), "magari" (kamo sreće, možda), "figurati" (ma molim te, nema na čemu), "allora" (dakle, pa) i "mannaggia" (do đavola).
+guide: Rimljani imaju svoj govor (romanesco): "daje!" umesto "dai!", "aò!" kad nekog dozivaju, a "mo'" umesto "adesso" (sad).
+guide: Savet: gledaj italijanske serije sa italijanskim titlovima. RAI ima besplatnu platformu RaiPlay, a deo sadržaja radi i van Italije.
+
+## L frasi | Fraze iz filmova
+w: certo = naravno|svakako
+w: davvero = stvarno|zaista
+w: attenzione = pažnja|oprez
+w: aspetta = čekaj|sačekaj
+w: vieni qui = dođi ovamo
+w: dai = ajde|hajde
+w: boh = pojma nemam # uz slegnuta ramena
+w: magari = kamo sreće|možda
+w: figurati = ma molim te|nema na čemu
+w: allora = dakle|onda|pa
+s: Cosa succede? = Šta se dešava?
+s: Cos'è successo? = Šta se desilo?|Šta se dogodilo?
+s: Lasciami in pace! = Pusti me na miru!|Ostavi me na miru!
+s: Hai ragione. = U pravu si.
+s: Non ti preoccupare. = Ne brini.|Bez brige.
+s: Ma dai! = Ma daj!|Ma nemoj!|Ma nije valjda!
+s: Va bene, d'accordo. = Važi, dogovoreno.|Dobro, dogovoreno.
+s: Dai, andiamo! = Ajde, idemo!|Hajde, idemo!
+
+## L colloquiale | Kako stvarno pričaju
+tip: Ovo je govorni jezik — u pisanju i na vestima ga nećeš sresti, ali u serijama i na ulici stalno.
+w: mannaggia = do đavola # blaga psovka
+w: che figata = baš super|kul
+w: figo = kul|super # "che figo!"
+w: casino = haos|gužva # lažni prijatelj — kockarnica je "casinò"
+w: un sacco = mnogo # "un sacco di gente"
+w: ci becchiamo = vidimo se # razgovorno
+w: mi raccomando = obavezno|nemoj zaboraviti
+w: ci sta = ima smisla|važi # rimski
+w: daje = ajde # rimski za "dai"
+w: me ne frego = baš me briga|boli me uvo
+s: Che figata! = Baš super!|Kul!
+s: Che casino! = Kakav haos!|Kakva gužva!
+s: C'era un sacco di gente. = Bilo je mnogo ljudi.|Bilo je gomila ljudi.
+s: Ci becchiamo domani. = Vidimo se sutra.
+s: Mannaggia, ho perso il treno! = Do đavola, propustio sam voz!
+s: Mi raccomando, chiamami! = Obavezno me pozovi!
+g: Che ___! = Baš super! :: figata :: figo, casino, sacco
+
+## S serie | Scena iz serije
+l: Giulia: Che c'hai? Sei strano oggi. = Šta ti je? Čudan si danas.
+l: Luca: Niente. Boh, non mi va di parlare. = Ništa. Ne znam, ne ide mi se priča.
+l: Giulia: Dai, lo vedo che c'è qualcosa. = Ajde, vidim da nešto ima.
+l: Luca: Il capo mi ha licenziato. = Šef me je otpustio.
+q: Šta se desilo Luki? :: Otpušten je :: Bolestan je, Dobio je povišicu
+l: Giulia: Davvero? Perché? = Stvarno? Zašto?
+l: Luca: Perché sono arrivato in ritardo un'altra volta. = Zato što sam opet zakasnio.
+l: Giulia: Non ti preoccupare, troverai un altro lavoro. = Ne brini, naći ćeš drugi posao.
+q: Zašto je Luka otpušten? :: Opet je zakasnio :: Svađao se sa šefom, Ukrao je novac
+l: Luca: Grazie, sei un'amica vera. = Hvala, ti si prava prijateljica.
+l: Giulia: Figurati. Dai, andiamo a prendere un aperitivo. = Ma molim te. Ajde, idemo na aperitiv.
+q: Šta Đulija predlaže? :: Da idu na aperitiv :: Da traže posao, Da gledaju film
+
+= UNIT | Vesti | Jezik vesti i lažni prijatelji
+guide: Jezik vesti je formalan i ponavlja iste obrasce: "il governo ha approvato" (vlada je usvojila), "secondo la polizia" (prema policiji), "le previsioni del tempo" (vremenska prognoza).
+guide: Glavne večernje vesti su "il telegiornale" (TG), na primer TG1 na RAI-ju.
+guide: U Italiji su česti najavljeni štrajkovi prevoza ("sciopero") — pre puta proveri vesti.
+guide: Lažni prijatelji na jednom mestu: camera (soba), caldo (toplo), firma (potpis), parenti (rođaci), libreria (knjižara), brutto (ružan), morbido (mekan), fattoria (farma), stanza (soba), cena (večera), casino (haos).
+
+## L notizie | Vesti
+w: notizie = vesti
+w: notizia = vest
+w: governo = vlada
+w: elezioni = izbori
+w: ministro = ministar
+w: sciopero = štrajk # štrajkovi prevoza su česti
+w: incidente = nesreća|udes
+w: prezzo = cena # lažni prijatelj — "cena" je večera
+w: legge = zakon
+w: aumento = povećanje|poskupljenje
+s: Il governo ha approvato una nuova legge. = Vlada je usvojila novi zakon.
+s: I prezzi sono aumentati. = Cene su porasle.
+s: Le elezioni saranno in primavera. = Izbori će biti na proleće.
+s: Domani c'è sciopero dei trasporti. = Sutra je štrajk prevoza.|Sutra štrajkuje prevoz.
+s: Non ci sono stati feriti nell'incidente. = U nesreći nije bilo povređenih.
+
+## L frasinotizie | Fraze sa vesti
+w: secondo = prema|drugi # "secondo la polizia"; inače "drugi"
+w: ha annunciato = najavio je|saopštio je
+w: diminuzione = smanjenje
+w: per cento = odsto|procenat
+w: paese = zemlja|selo # i država i selo
+w: comune = opština
+w: sindaco = gradonačelnik
+w: a causa di = zbog
+w: cronaca = hronika # "cronaca nera" = crna hronika
+w: previsioni = prognoza
+s: Il governo ha annunciato una diminuzione delle tasse. = Vlada je najavila smanjenje poreza.
+s: I prezzi sono aumentati del tre per cento. = Cene su porasle za tri odsto.|Cene su porasle za tri procenta.
+s: Il sindaco ha detto che la strada sarà chiusa. = Gradonačelnik je rekao da će ulica biti zatvorena.|Gradonačelnik je rekao da će put biti zatvoren.
+s: A causa della neve, hanno chiuso l'autostrada. = Zbog snega su zatvorili autoput.
+s: Il comune costruirà un nuovo asilo. = Opština će izgraditi novi vrtić.
+g: ___ la polizia, non ci sono stati feriti. = Prema policiji, nije bilo povređenih. :: Secondo :: A causa, Perché, Per
+
+## L falsi | Lažni prijatelji
+tip: Reči koje zvuče poznato, a znače nešto drugo: camera (soba), caldo (toplo), firma (potpis), parenti (rođaci), libreria (knjižara), brutto (ružan), morbido (mekan), fattoria (farma), stanza (soba), cena (večera), casino (haos), pasta (i kolač).
+w: brutto = ružan # lažni prijatelj — nema veze sa "bruto"
+w: morbido = mekan # lažni prijatelj
+w: fattoria = farma|seosko imanje # lažni prijatelj — fabrika je "fabbrica"
+w: stanza = soba # lažni prijatelj — stan je "appartamento"
+w: appartamento = stan
+w: fabbrica = fabrika
+w: biblioteca = biblioteka
+w: dimenticare = zaboraviti
+w: cercare = tražiti
+w: bello = lep
+s: Che tempo brutto! = Kakvo ružno vreme!
+s: Il letto è molto morbido. = Krevet je veoma mekan.
+s: Abbiamo un appartamento a Belgrado. = Imamo stan u Beogradu.
+s: Ho dimenticato le chiavi. = Zaboravio sam ključeve.
+s: Cerco una farmacia. = Tražim apoteku.
+s: Dov'è la libreria? = Gde je knjižara?
+g: Che tempo ___! = Kakvo ružno vreme! :: brutto :: bello, bruto, caldo
+
+## S telegiornale | Večernje vesti
+l: Conduttrice: Buonasera, benvenuti al telegiornale. = Dobro veče, dobro došli na vesti.
+l: Conduttrice: Il governo ha approvato oggi una nuova legge sulle pensioni. = Vlada je danas usvojila novi zakon o penzijama.
+l: Conduttrice: Le pensioni aumenteranno del quattro per cento l'anno prossimo. = Penzije će sledeće godine porasti za četiri odsto.
+q: O čemu je novi zakon? :: O penzijama :: O porezima, O školama
+q: Za koliko će porasti penzije? :: Četiri odsto :: Deset odsto, Dva odsto
+l: Conduttrice: Domani sciopero dei trasporti a Roma: metro e autobus a rischio. = Sutra štrajk prevoza u Rimu: metro i autobusi pod znakom pitanja.
+q: Šta se sutra dešava u Rimu? :: Štrajk prevoza :: Izbori, Utakmica
+l: Conduttrice: Secondo la polizia, nell'incidente sull'autostrada non ci sono stati feriti. = Prema policiji, u nesreći na autoputu nije bilo povređenih.
+l: Conduttrice: E ora le previsioni: domani nuvoloso, nel pomeriggio pioggia. = A sada prognoza: sutra oblačno, popodne kiša.
+l: Conduttrice: Temperature tra dieci e quindici gradi. = Temperature između deset i petnaest stepeni.
+q: Kakvo će vreme biti sutra? :: Oblačno, popodne kiša :: Sunčano i toplo, Sneg

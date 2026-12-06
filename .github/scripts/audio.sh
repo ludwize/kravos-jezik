@@ -11,7 +11,7 @@ pip install -q piper-tts onnxruntime 2>&1 | tail -2
 mkdir -p "$RUNNER_TEMP/voice"
 : > audio.log
 # language -> Piper voice path under rhasspy/piper-voices
-for spec in "sl sl/sl_SI/artur/medium/sl_SI-artur-medium" "es es/es_ES/davefx/medium/es_ES-davefx-medium"; do
+for spec in "sl sl/sl_SI/artur/medium/sl_SI-artur-medium" "es es/es_ES/davefx/medium/es_ES-davefx-medium" "it it/it_IT/paola/medium/it_IT-paola-medium"; do
   set -- $spec
   l=$1; v=$2
   base=https://huggingface.co/rhasspy/piper-voices/resolve/main

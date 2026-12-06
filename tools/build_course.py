@@ -12,6 +12,8 @@ META = {
            "loc": "slovenačkom", "acc": "slovenački", "chars": ["č", "š", "ž"], "voice": "Piper · sl_SI artur"},
     "es": {"lang": "es", "name": "Španski", "native": "Español", "flag": "🇪🇸", "tts": "es-ES",
            "loc": "španskom", "acc": "španski", "chars": ["á", "é", "í", "ó", "ú", "ñ", "¿", "¡"], "voice": "Piper · es_ES davefx"},
+    "it": {"lang": "it", "name": "Italijanski", "native": "Italiano", "flag": "🇮🇹", "tts": "it-IT",
+           "loc": "italijanskom", "acc": "italijanski", "chars": ["à", "è", "é", "ì", "ò", "ù"], "voice": "Piper · it_IT paola"},
 }
 
 

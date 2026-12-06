@@ -19,7 +19,7 @@ from gen_audio import key as audio_key  # noqa: E402
 
 COURSES = os.path.join(ROOT, "app/src/main/assets/courses")
 AUDIO = os.path.join(ROOT, "app/src/main/assets/audio")
-ORDER = ["sl", "es"]
+ORDER = ["sl", "es", "it"]
 
 
 def main(out):
